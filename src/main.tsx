@@ -6,8 +6,11 @@ import { captureUTMs } from "./lib/utm";
 import { hydratedPages, type InitialPage } from "./lib/hydrated-pages";
 import { QueryClient } from "@tanstack/react-query";
 import { readBlogBootstrap } from "./lib/blog-bootstrap.mjs";
+import routes from "virtual:consolidated-routes";
+import { followConsolidatedLinks } from "./lib/consolidated-routes.mjs";
 
 captureUTMs();
+followConsolidatedLinks(routes, document, window.location);
 
 const root = document.getElementById("root")!;
 const client = new QueryClient();

@@ -1,9 +1,23 @@
-import { defineConfig, type PreviewServer } from "vite";
+import { defineConfig, type Plugin, type PreviewServer } from "vite";
 import react from "@vitejs/plugin-react-swc";
 import path from "path";
-import { existsSync } from "node:fs";
+import { existsSync, readFileSync } from "node:fs";
 import { componentTagger } from "lovable-tagger";
 import viteCompression from "vite-plugin-compression";
+import { consolidatedRoutes } from "./src/lib/consolidated-routes.mjs";
+
+// Pages moved to fotz.pl, read from vercel.json so the app and the hosting
+// redirects cannot drift apart. Only the short path map enters the bundle.
+const consolidatedRoutesPlugin = (): Plugin => ({
+  name: "consolidated-routes",
+  resolveId: (id) => id === "virtual:consolidated-routes" ? `\0${id}` : null,
+  load(id) {
+    if (id !== "\0virtual:consolidated-routes") return null;
+    const hosting = path.resolve(__dirname, "vercel.json");
+    this.addWatchFile(hosting);
+    return `export default ${JSON.stringify(consolidatedRoutes(JSON.parse(readFileSync(hosting, "utf8")).redirects))};`;
+  },
+});
 
 // https://vitejs.dev/config/
 export default defineConfig(({ mode, isSsrBuild }) => ({
@@ -16,6 +30,7 @@ export default defineConfig(({ mode, isSsrBuild }) => ({
   },
   plugins: [
     react(),
+    consolidatedRoutesPlugin(),
     {
       name: "prerender-preview",
       configurePreviewServer(server: PreviewServer) {
