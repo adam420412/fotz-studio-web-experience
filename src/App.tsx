@@ -7,6 +7,7 @@ import { BrowserRouter, Routes, Route } from "react-router-dom";
 import { ThemeProvider } from "next-themes";
 import { LanguageProvider } from "@/contexts/LanguageContext";
 import { ScrollToTop } from "@/components/ScrollToTop";
+import { ConsolidatedRedirect } from "@/components/ConsolidatedRedirect";
 import { ErrorBoundary } from "@/components/ErrorBoundary";
 import { SEODevPanelLoader } from "@/components/dev/SEODevPanelLoader";
 import { CookieBannerLoader } from "@/components/CookieBannerLoader";
@@ -1525,6 +1526,7 @@ const App = ({ Router = BrowserRouter, client = queryClient, initialPage }: AppP
           <Sonner />
           <Router>
             <ScrollToTop />
+            <ConsolidatedRedirect />
             <ErrorBoundary>
             <Suspense fallback={<PageLoader />}>
               <Routes>
