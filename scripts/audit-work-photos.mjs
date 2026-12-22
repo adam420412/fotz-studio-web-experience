@@ -86,7 +86,11 @@ async function inspect(dir) {
 }
 await inspect(root);
 if (report.industryPages !== Object.keys(industryWork).length) report.errors.push({ issue: 'not all industry portfolio routes were built' });
-if (report.servicePages !== Object.keys(serviceWorkRoutes).length) report.errors.push({ issue: 'not all service portfolio routes were built' });
+// Offers consolidated into fotz.pl are redirected by the hosting and never built.
+const hosting = JSON.parse(await readFile(new URL('../vercel.json', import.meta.url), 'utf8'));
+const redirected = new Set(hosting.redirects.map(rule => rule.source));
+const builtServiceRoutes = Object.keys(serviceWorkRoutes).filter(route => !redirected.has(route));
+if (report.servicePages !== builtServiceRoutes.length) report.errors.push({ issue: 'not all service portfolio routes were built' });
 await mkdir(output, { recursive: true });
 await writeFile(path.join(output, 'photo-coverage.json'), JSON.stringify(report, null, 2) + '\n');
 console.log(JSON.stringify(report));

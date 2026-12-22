@@ -103,12 +103,6 @@
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://www.fotz-studio.pl/agencja-marketingowa/poznan</loc>
-    <lastmod>2026-10-13</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
     <loc>https://www.fotz-studio.pl/agencja-marketingowa/rzeszow</loc>
     <lastmod>2026-04-13</lastmod>
     <changefreq>monthly</changefreq>
@@ -157,12 +151,6 @@
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://www.fotz-studio.pl/seo/lokalne-poznan</loc>
-    <lastmod>2026-10-11</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
     <loc>https://www.fotz-studio.pl/seo/pozycjonowanie-gdansk</loc>
     <lastmod>2026-10-10</lastmod>
     <changefreq>monthly</changefreq>
@@ -183,12 +171,6 @@
   <url>
     <loc>https://www.fotz-studio.pl/seo/pozycjonowanie-lodz</loc>
     <lastmod>2026-10-10</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://www.fotz-studio.pl/seo/pozycjonowanie-poznan</loc>
-    <lastmod>2026-10-28</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -253,12 +235,6 @@
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://www.fotz-studio.pl/uslugi/sklepy-internetowe/poznan</loc>
-    <lastmod>2026-04-13</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
     <loc>https://www.fotz-studio.pl/uslugi/sklepy-internetowe/warszawa</loc>
     <lastmod>2026-04-13</lastmod>
     <changefreq>monthly</changefreq>
@@ -283,19 +259,7 @@
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://www.fotz-studio.pl/uslugi/strony-internetowe/ecommerce</loc>
-    <lastmod>2026-04-13</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
     <loc>https://www.fotz-studio.pl/uslugi/strony-internetowe/elblag</loc>
-    <lastmod>2026-04-13</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://www.fotz-studio.pl/uslugi/strony-internetowe/gdansk</loc>
     <lastmod>2026-04-13</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
@@ -403,12 +367,6 @@
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://www.fotz-studio.pl/uslugi/strony-internetowe/poznan</loc>
-    <lastmod>2026-11-19</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
     <loc>https://www.fotz-studio.pl/uslugi/strony-internetowe/radom</loc>
     <lastmod>2026-04-13</lastmod>
     <changefreq>monthly</changefreq>
@@ -453,24 +411,6 @@
   <url>
     <loc>https://www.fotz-studio.pl/uslugi/strony-internetowe/tychy</loc>
     <lastmod>2026-04-13</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://www.fotz-studio.pl/uslugi/strony-internetowe/warszawa</loc>
-    <lastmod>2026-04-13</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://www.fotz-studio.pl/uslugi/strony-internetowe/wielkopolska</loc>
-    <lastmod>2026-04-13</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://www.fotz-studio.pl/uslugi/strony-internetowe/wroclaw</loc>
-    <lastmod>2026-10-28</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>

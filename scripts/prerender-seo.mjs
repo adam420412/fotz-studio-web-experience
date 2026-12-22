@@ -70,6 +70,11 @@ const EXCLUDE_ROUTES = new Set([
   '/mapa-strony',
 ]);
 
+// Pages consolidated into fotz.pl. The redirects in vercel.json answer before any
+// file is served, so building these pages would only leave unreachable duplicates.
+const CONSOLIDATED_ROUTES = new Set(JSON.parse(fs.readFileSync(path.join(ROOT, 'vercel.json'), 'utf8')).redirects
+  .filter((rule) => rule.destination.startsWith('https://fotz.pl/')).map((rule) => rule.source));
+
 const LEGACY_REDIRECT_ROUTES = new Set([
   '/branding',
   '/produkcja-video',
@@ -155,6 +160,11 @@ let skipped = 0;
 let errors = 0;
 
 for (const route of routes) {
+  if (CONSOLIDATED_ROUTES.has(route.path)) {
+    skipped++;
+    continue;
+  }
+
   if (EXCLUDE_ROUTES.has(route.path)) {
     console.log(`   ⏭️  Excluded from prerender (static file): ${route.path}`);
     skipped++;

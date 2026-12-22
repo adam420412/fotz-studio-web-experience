@@ -64,6 +64,12 @@ test('invalid slugs and unsupported methods cannot query the CMS',async()=>{
   assert.equal(response.status,405);
 });
 
+test('live sitemap omits published articles whose address is redirected by the hosting configuration',()=>{
+  const body=mergeBlogSitemap(baseXml,[article,{...article,slug:'przeniesiony-wpis'}],new Set(['/blog/przeniesiony-wpis']));
+  assert.match(body,/nowy-opublikowany-wpis/);
+  assert.doesNotMatch(body,/przeniesiony-wpis/);
+});
+
 test('live sitemap retains reviewed paths and dates, appends new publications once, and omits noindex tests',async()=>{
   const articles=[article,article,{...article,slug:'starszy-poradnik'},{...article,slug:'test',title:'Test',meta_description:'',excerpt:''}];
   const body=mergeBlogSitemap(baseXml,articles);

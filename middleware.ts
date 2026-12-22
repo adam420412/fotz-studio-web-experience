@@ -16,8 +16,8 @@
  * Static prerendered routes (dist/<route>/index.html) are served directly by
  * Vercel's static layer with HTTP 200 — middleware does not touch them.
  */
-import manifest from './known-routes.json';
-import retiredPodcast from './src/data/retired-podcast.json';
+import manifest from './known-routes.json' with { type: 'json' };
+import retiredPodcast from './src/data/retired-podcast.json' with { type: 'json' };
 import { notFoundHtml } from './src/lib/not-found-html.mjs';
 
 // A withdrawn offer has no equivalent replacement. Return a genuine 410

@@ -87,7 +87,8 @@ test('CMS and SPA aliases match hosting redirects and preserve parameters withou
   const { readFile } = await import('node:fs/promises');
   const config = JSON.parse(await readFile(new URL('../vercel.json', import.meta.url), 'utf8'));
   const app = await readFile(new URL('../src/App.tsx', import.meta.url), 'utf8');
-  const aliases = ['/blog/okr-co-to', '/blog/nps-co-to-jest', '/blog/reklama-programatyczna-co-to', '/blog/zero-trust-security-co-to-jest-jak-wdrozyz', '/blog/api-gateway-co-to-jest-jak-wybrac-kong-aws-apigee', '/uslugi/audyt-seo', '/uslugi/strony-internetowe/kielce', '/social-media', '/content-marketing', '/blog/automatyzacja-marketingu'];
+  // Aliases of pages consolidated into fotz.pl are covered by redirect-parity.test.mjs.
+  const aliases = ['/blog/okr-co-to', '/blog/nps-co-to-jest', '/blog/reklama-programatyczna-co-to', '/blog/zero-trust-security-co-to-jest-jak-wdrozyz', '/blog/api-gateway-co-to-jest-jak-wybrac-kong-aws-apigee', '/uslugi/audyt-seo', '/uslugi/strony-internetowe/kielce', '/content-marketing', '/blog/automatyzacja-marketingu'];
   for (const from of aliases) {
     const redirect = config.redirects.find(item => item.source === from);
     assert.equal(redirect.permanent, true);
