@@ -4,13 +4,11 @@ export default {
   site: process.env.FOTZ_AUDIT_SITE || 'https://www.fotz-studio.pl',
   outputPath: process.env.FOTZ_AUDIT_OUTPUT || './reports/unlighthouse',
   urls: process.env.FOTZ_AUDIT_PATHS?.split(',').filter(Boolean) || [
-    '/', '/uslugi', '/social-media/obsluga', '/agencja-social-media',
-    '/social-media/content', '/uslugi/strony-internetowe',
-    '/uslugi/strony-internetowe/wielkopolska', '/uslugi/video-marketing',
-    '/uslugi/fotografia-produktowa', '/seo/audyt', '/realizacje',
-    '/realizacje/enea-stadion', '/realizacje/gierki', '/realizacje/klagem',
-    '/o-nas', '/kontakt', '/cennik', '/dla-kogo/instytucje',
-    '/blog/ile-kosztuje-strona-internetowa', '/blog/strona-internetowa-dla-malej-firmy',
+    '/', '/uslugi', '/social-media/warszawa', '/agencja-social-media/warszawa',
+    '/social-media/content', '/uslugi/strony-internetowe/krakow', '/uslugi/sklepy-internetowe/warszawa', '/agencja-marketingowa/warszawa',
+    '/performance-marketing/google-ads/warszawa', '/seo/audyt', '/seo/pozycjonowanie-warszawa', '/performance-marketing/facebook-ads/warszawa',
+    '/performance-marketing/tiktok-ads/poznan', '/wizualizacje-3d', '/kalkulator-cen', '/faq',
+    '/cennik', '/dla-kogo/instytucje', '/dla-kogo/automotive', '/blog/strona-internetowa-dla-malej-firmy',
   ],
   scanner: { device: 'mobile', samples: 1, throttle: true, dynamicSampling: false },
   // One Lighthouse worker avoids CPU contention distorting measurements.

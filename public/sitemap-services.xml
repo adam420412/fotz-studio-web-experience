@@ -73,12 +73,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://www.fotz-studio.pl/performance-marketing/facebook-ads/poznan</loc>
-    <lastmod>2026-10-28</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://www.fotz-studio.pl/performance-marketing/facebook-ads/rzeszow</loc>
     <lastmod>2026-04-13</lastmod>
     <changefreq>monthly</changefreq>
@@ -158,12 +152,6 @@
   </url>
   <url>
     <loc>https://www.fotz-studio.pl/performance-marketing/google-ads/lublin</loc>
-    <lastmod>2026-04-13</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://www.fotz-studio.pl/performance-marketing/google-ads/poznan</loc>
     <lastmod>2026-04-13</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
@@ -277,12 +265,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://www.fotz-studio.pl/seo/ecommerce</loc>
-    <lastmod>2026-10-11</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://www.fotz-studio.pl/seo/google-maps</loc>
     <lastmod>2026-04-13</lastmod>
     <changefreq>monthly</changefreq>
@@ -325,36 +307,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://www.fotz-studio.pl/uslugi/fotografia</loc>
-    <lastmod>2026-10-28</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://www.fotz-studio.pl/uslugi/fotografia-produktowa</loc>
-    <lastmod>2026-10-15</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://www.fotz-studio.pl/uslugi/identyfikacja-wizualna</loc>
-    <lastmod>2026-04-13</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://www.fotz-studio.pl/uslugi/identyfikacja-wizualna-firmy</loc>
-    <lastmod>2026-04-13</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://www.fotz-studio.pl/uslugi/kampania-google-ads</loc>
-    <lastmod>2026-04-13</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://www.fotz-studio.pl/uslugi/landing-page</loc>
     <lastmod>2026-04-13</lastmod>
     <changefreq>monthly</changefreq>
@@ -362,12 +314,6 @@
   </url>
   <url>
     <loc>https://www.fotz-studio.pl/uslugi/lead-generation</loc>
-    <lastmod>2026-04-13</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://www.fotz-studio.pl/uslugi/logo-i-branding</loc>
     <lastmod>2026-04-13</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
@@ -385,20 +331,8 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://www.fotz-studio.pl/uslugi/marketing-internetowy</loc>
-    <lastmod>2026-10-11</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://www.fotz-studio.pl/uslugi/optymalizacja-strony-internetowej</loc>
     <lastmod>2026-10-11</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://www.fotz-studio.pl/uslugi/pozycjonowanie-lokalne</loc>
-    <lastmod>2026-10-16</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -475,48 +409,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://www.fotz-studio.pl/uslugi/projekt-strony-internetowej</loc>
-    <lastmod>2026-04-13</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://www.fotz-studio.pl/uslugi/projektowanie-stron-internetowych</loc>
-    <lastmod>2026-04-13</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://www.fotz-studio.pl/uslugi/reklama-facebook</loc>
-    <lastmod>2026-10-13</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://www.fotz-studio.pl/uslugi/reklama-instagram</loc>
-    <lastmod>2026-10-11</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://www.fotz-studio.pl/uslugi/sklep-woocommerce</loc>
-    <lastmod>2026-04-13</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://www.fotz-studio.pl/uslugi/sklepy-internetowe</loc>
-    <lastmod>2026-04-13</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://www.fotz-studio.pl/uslugi/social-media-marketing</loc>
-    <lastmod>2026-10-11</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://www.fotz-studio.pl/uslugi/strona-internetowa-dla-fotografa</loc>
     <lastmod>2026-04-13</lastmod>
     <changefreq>monthly</changefreq>
@@ -553,30 +445,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://www.fotz-studio.pl/uslugi/strona-wordpress</loc>
-    <lastmod>2026-04-13</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://www.fotz-studio.pl/uslugi/strony-internetowe-dla-firm</loc>
-    <lastmod>2026-10-13</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://www.fotz-studio.pl/uslugi/tworzenie-sklepow-internetowych</loc>
-    <lastmod>2026-04-13</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://www.fotz-studio.pl/uslugi/tworzenie-stron-internetowych</loc>
-    <lastmod>2026-04-13</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://www.fotz-studio.pl/uslugi/tworzenie-stron-internetowych/bialystok</loc>
     <lastmod>2026-10-08</lastmod>
     <changefreq>monthly</changefreq>
@@ -584,12 +452,6 @@
   </url>
   <url>
     <loc>https://www.fotz-studio.pl/uslugi/tworzenie-stron-internetowych/bydgoszcz</loc>
-    <lastmod>2026-04-13</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://www.fotz-studio.pl/uslugi/tworzenie-stron-internetowych/gdansk</loc>
     <lastmod>2026-04-13</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
@@ -619,12 +481,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://www.fotz-studio.pl/uslugi/tworzenie-stron-internetowych/poznan</loc>
-    <lastmod>2026-04-13</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://www.fotz-studio.pl/uslugi/tworzenie-stron-internetowych/szczecin</loc>
     <lastmod>2026-04-13</lastmod>
     <changefreq>monthly</changefreq>
@@ -636,43 +492,11 @@
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
-  <url>
-    <loc>https://www.fotz-studio.pl/uslugi/tworzenie-stron-internetowych/warszawa</loc>
-    <lastmod>2026-04-13</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://www.fotz-studio.pl/uslugi/tworzenie-stron-internetowych/wroclaw</loc>
-    <lastmod>2026-04-13</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://www.fotz-studio.pl/uslugi/tworzenie-stron-www</loc>
-    <lastmod>2026-04-13</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://www.fotz-studio.pl/uslugi/video-marketing</loc>
-    <lastmod>2026-10-13</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://www.fotz-studio.pl/social-media/obsluga</loc>
-    <lastmod>2026-10-28</lastmod>
-  </url>
-  <url><loc>https://www.fotz-studio.pl/agencja-kreatywna-poznan</loc></url>
   <url><loc>https://www.fotz-studio.pl/agencja-marketingowa-olsztyn</loc></url>
   <url><loc>https://www.fotz-studio.pl/agencja-marketingowa-opole</loc><lastmod>2026-10-13</lastmod></url>
   <url><loc>https://www.fotz-studio.pl/agencja-marketingowa-torun</loc></url>
   <url><loc>https://www.fotz-studio.pl/ai-marketing</loc><lastmod>2026-10-11</lastmod></url>
   <url><loc>https://www.fotz-studio.pl/ai-seo</loc><lastmod>2026-10-11</lastmod></url>
-  <url><loc>https://www.fotz-studio.pl/cennik-pozycjonowania</loc></url>
-  <url><loc>https://www.fotz-studio.pl/cennik-stron-internetowych</loc></url>
-  <url><loc>https://www.fotz-studio.pl/cennik-tworzenia-stron</loc></url>
   <url><loc>https://www.fotz-studio.pl/pozycjonowanie/elblag</loc><lastmod>2026-10-11</lastmod></url>
   <url><loc>https://www.fotz-studio.pl/pozycjonowanie/gliwice</loc><lastmod>2026-10-11</lastmod></url>
   <url><loc>https://www.fotz-studio.pl/pozycjonowanie/kalisz</loc><lastmod>2026-10-11</lastmod></url>

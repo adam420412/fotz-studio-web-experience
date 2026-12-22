@@ -38,14 +38,15 @@ export async function serveBlogArticle(request, { config, template, renderPage, 
   }
 }
 
-export function mergeBlogSitemap(baseXml, articles) {
+export function mergeBlogSitemap(baseXml, articles, redirected = new Set()) {
   // Retain reviewed static URLs and their real lastmod dates; append new CMS
-  // pages once, excluding the deliberately non-indexable test article.
+  // pages once, excluding the deliberately non-indexable test article and
+  // articles whose address is redirected by the hosting configuration.
   const known = new Set([...baseXml.matchAll(/<loc>\s*([^<]+)\s*<\/loc>/g)].map(match => match[1].trim()));
   const additions = [];
   for (const article of articles) {
     const meta = getBlogMetadata(article);
-    if (meta.noIndex || known.has(meta.canonical)) continue;
+    if (meta.noIndex || known.has(meta.canonical) || redirected.has(`/blog/${article.slug}`)) continue;
     known.add(meta.canonical);
     const date = article.updated_at || article.published_at;
     const lastmod = date && Number.isFinite(Date.parse(date)) ? `<lastmod>${new Date(date).toISOString()}</lastmod>` : '';
@@ -55,11 +56,11 @@ export function mergeBlogSitemap(baseXml, articles) {
   return baseXml.replace('</urlset>', () => `${additions.join('\n')}\n</urlset>`);
 }
 
-export async function serveBlogSitemap(request, { config, baseXml, fetcher = fetch, logError = console.error }) {
+export async function serveBlogSitemap(request, { config, baseXml, redirected, fetcher = fetch, logError = console.error }) {
   if (!['GET', 'HEAD'].includes(request.method)) return new Response(null, { status: 405, headers: { Allow: 'GET, HEAD' } });
   try {
     const articles = await listPublishedArticles(config, fetcher);
-    const body = mergeBlogSitemap(baseXml, articles);
+    const body = mergeBlogSitemap(baseXml, articles, redirected);
     return new Response(request.method === 'HEAD' ? null : body, { headers: { ...headers, 'content-type': 'application/xml; charset=utf-8', 'x-fotz-content': 'live-cms-sitemap' } });
   } catch (error) {
     logError('Live blog sitemap unavailable:', error instanceof Error ? error.message : 'unknown failure');

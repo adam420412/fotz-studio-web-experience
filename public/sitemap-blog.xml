@@ -1,12 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
-    <loc>https://www.fotz-studio.pl/blog/agencja-social-media-cennik</loc>
-    <lastmod>2026-07-02</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
     <loc>https://www.fotz-studio.pl/blog/czy-warto-zatrudnic-agencje-social-media</loc>
     <lastmod>2026-07-02</lastmod>
     <changefreq>weekly</changefreq>
@@ -21,12 +15,6 @@
   <url>
     <loc>https://www.fotz-studio.pl/blog/wideo-produktowe-czy-zdjecia</loc>
     <lastmod>2026-07-02</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://www.fotz-studio.pl/blog/ile-kosztuje-rolka-dla-firmy</loc>
-    <lastmod>2026-07-03</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -476,12 +464,6 @@
   </url>
   <url>
     <loc>https://www.fotz-studio.pl/blog/ceidg-co-to-jest</loc>
-    <lastmod>2026-07-02</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://www.fotz-studio.pl/blog/cennik-facebook-ads</loc>
     <lastmod>2026-07-02</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
@@ -1405,12 +1387,6 @@
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://www.fotz-studio.pl/blog/google-ads-cennik</loc>
-    <lastmod>2026-07-02</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
     <loc>https://www.fotz-studio.pl/blog/google-ads-co-to</loc>
     <lastmod>2026-07-02</lastmod>
     <changefreq>weekly</changefreq>
@@ -1615,12 +1591,6 @@
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://www.fotz-studio.pl/blog/ile-kosztuje-film-reklamowy</loc>
-    <lastmod>2026-07-11</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
     <loc>https://www.fotz-studio.pl/blog/ile-kosztuje-reklama-wideo-facebook</loc>
     <lastmod>2026-07-11</lastmod>
     <changefreq>weekly</changefreq>
@@ -1628,24 +1598,6 @@
   </url>
   <url>
     <loc>https://www.fotz-studio.pl/blog/ile-kosztuje-logo</loc>
-    <lastmod>2026-07-02</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://www.fotz-studio.pl/blog/ile-kosztuje-pozycjonowanie</loc>
-    <lastmod>2026-07-02</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://www.fotz-studio.pl/blog/ile-kosztuje-reklama-w-google</loc>
-    <lastmod>2026-07-02</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://www.fotz-studio.pl/blog/ile-kosztuje-strona-internetowa</loc>
     <lastmod>2026-07-02</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
@@ -2647,12 +2599,6 @@
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://www.fotz-studio.pl/blog/pozycjonowanie-sklepu-internetowego</loc>
-    <lastmod>2026-10-11</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
     <loc>https://www.fotz-studio.pl/blog/pozycjonowanie-stron-cena</loc>
     <lastmod>2026-10-11</lastmod>
     <changefreq>weekly</changefreq>
@@ -2751,12 +2697,6 @@
   <url>
     <loc>https://www.fotz-studio.pl/blog/prospecting-b2b-generowanie-leadow</loc>
     <lastmod>2026-07-02</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://www.fotz-studio.pl/blog/prowadzenie-social-media-cennik</loc>
-    <lastmod>2026-10-28</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -3679,12 +3619,6 @@
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://www.fotz-studio.pl/blog/tworzenie-stron-internetowych-cennik</loc>
-    <lastmod>2026-07-02</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
     <loc>https://www.fotz-studio.pl/blog/typescript-5-5-5-6-inferred-predicates-using-isolated-declarations-2024</loc>
     <lastmod>2026-07-02</lastmod>
     <changefreq>weekly</changefreq>
@@ -4105,8 +4039,6 @@
   <url><loc>https://www.fotz-studio.pl/blog/efektywny-przewodnik-reklama-internet-male-firmy</loc></url>
   <url><loc>https://www.fotz-studio.pl/blog/formy-reklamy-online-skuteczne-rozwiazania-dla-msp-w-polsce</loc></url>
   <url><loc>https://www.fotz-studio.pl/blog/google-business-profile-optymalizacja-przewodnik-dla-firm</loc></url>
-  <url><loc>https://www.fotz-studio.pl/blog/ile-kosztuje-pozycjonowanie-cennik-2026</loc></url>
-  <url><loc>https://www.fotz-studio.pl/blog/ile-kosztuje-strona-internetowa-realne-koszty-i-zwrot</loc></url>
   <url><loc>https://www.fotz-studio.pl/blog/jak-budowac-skuteczna-strategie-marketingowa-dla-firmy</loc></url>
   <url><loc>https://www.fotz-studio.pl/blog/jak-marketing-internetowy-pomaga-rozwijac-mala-firme</loc></url>
   <url><loc>https://www.fotz-studio.pl/blog/jak-media-spolecznosciowe-buduja-marke-i-wzrost-firmy</loc></url>
