@@ -685,6 +685,17 @@
       "permanent": true
     },
     {
+      "source": "/",
+      "has": [
+        {
+          "type": "host",
+          "value": "fotz-studio.pl"
+        }
+      ],
+      "destination": "https://www.fotz-studio.pl/",
+      "permanent": true
+    },
+    {
       "source": "/:path*",
       "has": [
         {
