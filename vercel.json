@@ -740,45 +740,163 @@
       "statusCode": 301
     },
     {
-      "source": "/",
-      "has": [
-        {
-          "type": "host",
-          "value": "fotz-studio.pl"
-        }
-      ],
-      "destination": "https://www.fotz-studio.pl/",
-      "permanent": true
+      "source": "/portfolio/apartamenty-chorwacja",
+      "destination": "https://fotz.pl/project/apartamenty-chorwacja/",
+      "statusCode": 301
     },
     {
-      "source": "/:path*",
-      "has": [
-        {
-          "type": "host",
-          "value": "fotz-studio.pl"
-        }
-      ],
-      "destination": "https://www.fotz-studio.pl/:path*",
-      "permanent": true
+      "source": "/portfolio/celsjusz",
+      "destination": "https://fotz.pl/project/strona-internetowa-dla-firmy-oze/",
+      "statusCode": 301
+    },
+    {
+      "source": "/portfolio/cute-dumpling",
+      "destination": "https://fotz.pl/portfolio-fotz/",
+      "statusCode": 301
+    },
+    {
+      "source": "/portfolio/dawid-edu",
+      "destination": "https://fotz.pl/project/dawid-edu/",
+      "statusCode": 301
+    },
+    {
+      "source": "/portfolio/enea-stadion",
+      "destination": "https://fotz.pl/project/strona-internetowa-dla-enea-stadion-poznan/",
+      "statusCode": 301
+    },
+    {
+      "source": "/portfolio/fabryka-virali",
+      "destination": "https://fotz.pl/portfolio-fotz/",
+      "statusCode": 301
+    },
+    {
+      "source": "/portfolio/fps",
+      "destination": "https://fotz.pl/project/strona-internetowa-dla-fps-fabryka-pojazdow-szynowych-poznan/",
+      "statusCode": 301
+    },
+    {
+      "source": "/portfolio/fps-cegielski",
+      "destination": "https://fotz.pl/project/strona-internetowa-dla-fps-fabryka-pojazdow-szynowych-poznan/",
+      "statusCode": 301
+    },
+    {
+      "source": "/portfolio/fps-poznan",
+      "destination": "https://fotz.pl/project/strona-internetowa-dla-fps-fabryka-pojazdow-szynowych-poznan/",
+      "statusCode": 301
+    },
+    {
+      "source": "/portfolio/friendly-gas",
+      "destination": "https://fotz.pl/project/strona-internetowa-dla-firmy-friendly-gas/",
+      "statusCode": 301
+    },
+    {
+      "source": "/portfolio/gierki",
+      "destination": "https://fotz.pl/project/strona-internetowa-dla-firmy-gierki-activity-bar/",
+      "statusCode": 301
+    },
+    {
+      "source": "/portfolio/graf",
+      "destination": "https://fotz.pl/project/strona-internetowa-dla-firmy-tapicerskiej/",
+      "statusCode": 301
+    },
+    {
+      "source": "/portfolio/graf-tapicerstwo",
+      "destination": "https://fotz.pl/project/strona-internetowa-dla-firmy-tapicerskiej/",
+      "statusCode": 301
+    },
+    {
+      "source": "/portfolio/klagem",
+      "destination": "https://fotz.pl/project/strona-internetowa-dla-firmy-klagem/",
+      "statusCode": 301
+    },
+    {
+      "source": "/portfolio/lauvjah",
+      "destination": "https://fotz.pl/project/strona-internetowa-dla-firmy-transportowej/",
+      "statusCode": 301
+    },
+    {
+      "source": "/portfolio/mechanica",
+      "destination": "https://fotz.pl/project/strona-internetowa-dla-auto-spa-stary-browar-2/",
+      "statusCode": 301
+    },
+    {
+      "source": "/portfolio/przedszkole",
+      "destination": "https://fotz.pl/project/strona-internetowa-dla-dla-publicznego-przedszkola-mali-przyjaciele/",
+      "statusCode": 301
+    },
+    {
+      "source": "/portfolio/rppg",
+      "destination": "https://fotz.pl/project/strona-internetowa-dla-firmy-rppg-rada-polskich-przedsiebiorcow-globalnych/",
+      "statusCode": 301
+    },
+    {
+      "source": "/portfolio/sookar",
+      "destination": "https://fotz.pl/project/strona-internetowa-dla-sprzedazy-luksusowych-aut/",
+      "statusCode": 301
+    },
+    {
+      "source": "/portfolio/stageplan",
+      "destination": "https://fotz.pl/project/strona-internetowa-dla-firmy-od-techniki-scenicznej/",
+      "statusCode": 301
+    },
+    {
+      "source": "/portfolio/verthe",
+      "destination": "https://fotz.pl/project/strona-internetowa-dla-verthe/",
+      "statusCode": 301
+    },
+    {
+      "source": "/portfolio/victory-cars",
+      "destination": "https://fotz.pl/project/strona-internetowa-dla-salonu-aut-luksusowych/",
+      "statusCode": 301
+    },
+    {
+      "source": "/portfolio/wsb-merito",
+      "destination": "https://fotz.pl/project/wsb-merito/",
+      "statusCode": 301
+    },
+    {
+      "source": "/sklepy-internetowe-poznan",
+      "destination": "https://fotz.pl/sklepy-internetowe-poznan/",
+      "statusCode": 301
+    },
+    {
+      "source": "/strony-internetowe-ecommerce",
+      "destination": "https://fotz.pl/sklepy-internetowe-poznan/",
+      "statusCode": 301
+    },
+    {
+      "source": "/strony-internetowe-gdansk",
+      "destination": "https://fotz.pl/strony-internetowe-gdansk/",
+      "statusCode": 301
+    },
+    {
+      "source": "/strony-internetowe-kielce",
+      "destination": "/strony-internetowe/kielce",
+      "statusCode": 301
+    },
+    {
+      "source": "/strony-internetowe-poznan",
+      "destination": "https://fotz.pl/",
+      "statusCode": 301
+    },
+    {
+      "source": "/strony-internetowe-warszawa",
+      "destination": "https://fotz.pl/strony-internetowe-warszawa/",
+      "statusCode": 301
+    },
+    {
+      "source": "/strony-internetowe-wielkopolska",
+      "destination": "https://fotz.pl/",
+      "statusCode": 301
+    },
+    {
+      "source": "/strony-internetowe-wroclaw",
+      "destination": "https://fotz.pl/strony-internetowe-wroclaw/",
+      "statusCode": 301
     },
     {
       "source": "/strony-internetowe",
       "destination": "https://fotz.pl/strony-internetowe/",
-      "permanent": true
-    },
-    {
-      "source": "/strony-internetowe-:city",
-      "destination": "/uslugi/strony-internetowe/:city",
-      "permanent": true
-    },
-    {
-      "source": "/sklepy-internetowe-:city",
-      "destination": "/uslugi/sklepy-internetowe/:city",
-      "permanent": true
-    },
-    {
-      "source": "/tiktok-ads-gdansk",
-      "destination": "/performance-marketing/tiktok-ads/gdansk",
       "permanent": true
     },
     {
@@ -827,11 +945,6 @@
       "permanent": true
     },
     {
-      "source": "/audyt-seo",
-      "destination": "/seo/audyt",
-      "permanent": true
-    },
-    {
       "source": "/pozycjonowanie",
       "destination": "https://fotz.pl/pozycjonowanie-stron-poznan/",
       "permanent": true
@@ -839,11 +952,6 @@
     {
       "source": "/pozycjonowanie-stron-poznan",
       "destination": "https://fotz.pl/pozycjonowanie-stron-poznan/",
-      "permanent": true
-    },
-    {
-      "source": "/pozycjonowanie-google-maps",
-      "destination": "/seo/google-maps",
       "permanent": true
     },
     {
@@ -877,6 +985,248 @@
       "permanent": true
     },
     {
+      "source": "/blog/seo-ecommerce",
+      "destination": "https://fotz.pl/pozycjonowanie-sklepow-internetowych-poznan/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/seo-lokalne-poznan-poradnik",
+      "destination": "https://fotz.pl/pozycjonowanie-lokalne/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/seo-dla-sklepow-internetowych",
+      "destination": "https://fotz.pl/pozycjonowanie-sklepow-internetowych-poznan/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/ile-kosztuje-strona",
+      "destination": "https://fotz.pl/strony-internetowe/ile-kosztuje-strona-internetowa/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/google-ads-poradnik",
+      "destination": "https://fotz.pl/google-ads-poznan/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/seo-lokalne-poznan",
+      "destination": "https://fotz.pl/pozycjonowanie-lokalne/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/koszt-strony-internetowej",
+      "destination": "https://fotz.pl/strony-internetowe/ile-kosztuje-strona-internetowa/",
+      "permanent": true
+    },
+    {
+      "source": "/case-study-enea",
+      "destination": "https://fotz.pl/project/strona-internetowa-dla-enea-stadion-poznan/",
+      "permanent": true
+    },
+    {
+      "source": "/case-study-fps",
+      "destination": "https://fotz.pl/project/strona-internetowa-dla-fps-fabryka-pojazdow-szynowych-poznan/",
+      "permanent": true
+    },
+    {
+      "source": "/case-study-rppg",
+      "destination": "https://fotz.pl/project/strona-internetowa-dla-firmy-rppg-rada-polskich-przedsiebiorcow-globalnych/",
+      "permanent": true
+    },
+    {
+      "source": "/case-study-verthe",
+      "destination": "https://fotz.pl/project/strona-internetowa-dla-verthe/",
+      "permanent": true
+    },
+    {
+      "source": "/case-study-victory-cars",
+      "destination": "https://fotz.pl/project/strona-internetowa-dla-salonu-aut-luksusowych/",
+      "permanent": true
+    },
+    {
+      "source": "/case-study-przedszkole",
+      "destination": "https://fotz.pl/project/strona-internetowa-dla-dla-publicznego-przedszkola-mali-przyjaciele/",
+      "permanent": true
+    },
+    {
+      "source": "/case-study-cute-dumpling",
+      "destination": "https://fotz.pl/portfolio-fotz/",
+      "permanent": true
+    },
+    {
+      "source": "/case-study-klagem",
+      "destination": "https://fotz.pl/project/strona-internetowa-dla-firmy-klagem/",
+      "permanent": true
+    },
+    {
+      "source": "/case-study-mechanica",
+      "destination": "https://fotz.pl/project/strona-internetowa-dla-auto-spa-stary-browar-2/",
+      "permanent": true
+    },
+    {
+      "source": "/case-study-gierki",
+      "destination": "https://fotz.pl/project/strona-internetowa-dla-firmy-gierki-activity-bar/",
+      "permanent": true
+    },
+    {
+      "source": "/case-study-graf",
+      "destination": "https://fotz.pl/project/strona-internetowa-dla-firmy-tapicerskiej/",
+      "permanent": true
+    },
+    {
+      "source": "/case-study-fabryka-virali",
+      "destination": "https://fotz.pl/portfolio-fotz/",
+      "permanent": true
+    },
+    {
+      "source": "/case-study-friendly-gas",
+      "destination": "https://fotz.pl/project/strona-internetowa-dla-firmy-friendly-gas/",
+      "permanent": true
+    },
+    {
+      "source": "/case-study-celsjusz",
+      "destination": "https://fotz.pl/project/strona-internetowa-dla-firmy-oze/",
+      "permanent": true
+    },
+    {
+      "source": "/case-study-sookar",
+      "destination": "https://fotz.pl/project/strona-internetowa-dla-sprzedazy-luksusowych-aut/",
+      "permanent": true
+    },
+    {
+      "source": "/case-study-stageplan",
+      "destination": "https://fotz.pl/project/strona-internetowa-dla-firmy-od-techniki-scenicznej/",
+      "permanent": true
+    },
+    {
+      "source": "/case-study-apartamenty",
+      "destination": "https://fotz.pl/project/apartamenty-chorwacja/",
+      "permanent": true
+    },
+    {
+      "source": "/case-study-lauvjah",
+      "destination": "https://fotz.pl/project/strona-internetowa-dla-firmy-transportowej/",
+      "permanent": true
+    },
+    {
+      "source": "/realizacje/fps",
+      "destination": "https://fotz.pl/project/strona-internetowa-dla-fps-fabryka-pojazdow-szynowych-poznan/",
+      "permanent": true
+    },
+    {
+      "source": "/realizacje/graf",
+      "destination": "https://fotz.pl/project/strona-internetowa-dla-firmy-tapicerskiej/",
+      "permanent": true
+    },
+    {
+      "source": "/agencja-social-media-poznan",
+      "destination": "https://fotz.pl/agencja-social-media-poznan-marketing-i-reklama-facebook/",
+      "permanent": true
+    },
+    {
+      "source": "/landing-page",
+      "destination": "https://fotz.pl/strony-internetowe/",
+      "permanent": true
+    },
+    {
+      "source": "/social-media/meta",
+      "destination": "https://fotz.pl/reklama-na-facebooku-poznan/",
+      "permanent": true
+    },
+    {
+      "source": "/uslugi/seo",
+      "destination": "https://fotz.pl/pozycjonowanie-stron-poznan/",
+      "permanent": true
+    },
+    {
+      "source": "/uslugi/seo/:path*",
+      "destination": "https://fotz.pl/pozycjonowanie-stron-poznan/",
+      "permanent": true
+    },
+    {
+      "source": "/uslugi/google-ads",
+      "destination": "https://fotz.pl/google-ads-poznan/",
+      "permanent": true
+    },
+    {
+      "source": "/uslugi/google-ads/:path*",
+      "destination": "https://fotz.pl/google-ads-poznan/",
+      "permanent": true
+    },
+    {
+      "source": "/uslugi/strony-www",
+      "destination": "https://fotz.pl/strony-internetowe/",
+      "permanent": true
+    },
+    {
+      "source": "/uslugi/strony-www/:path*",
+      "destination": "https://fotz.pl/strony-internetowe/",
+      "permanent": true
+    },
+    {
+      "source": "/uslugi/social-media",
+      "destination": "https://fotz.pl/prowadzenie-social-media/",
+      "permanent": true
+    },
+    {
+      "source": "/uslugi/social-media/:path*",
+      "destination": "https://fotz.pl/prowadzenie-social-media/",
+      "permanent": true
+    },
+    {
+      "source": "/portfolio",
+      "destination": "https://fotz.pl/portfolio-fotz/",
+      "permanent": true
+    },
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "host",
+          "value": "fotz-studio.pl"
+        }
+      ],
+      "destination": "https://www.fotz-studio.pl/",
+      "permanent": true
+    },
+    {
+      "source": "/:path*",
+      "has": [
+        {
+          "type": "host",
+          "value": "fotz-studio.pl"
+        }
+      ],
+      "destination": "https://www.fotz-studio.pl/:path*",
+      "permanent": true
+    },
+    {
+      "source": "/strony-internetowe-:city",
+      "destination": "/uslugi/strony-internetowe/:city",
+      "permanent": true
+    },
+    {
+      "source": "/sklepy-internetowe-:city",
+      "destination": "/uslugi/sklepy-internetowe/:city",
+      "permanent": true
+    },
+    {
+      "source": "/tiktok-ads-gdansk",
+      "destination": "/performance-marketing/tiktok-ads/gdansk",
+      "permanent": true
+    },
+    {
+      "source": "/audyt-seo",
+      "destination": "/seo/audyt",
+      "permanent": true
+    },
+    {
+      "source": "/pozycjonowanie-google-maps",
+      "destination": "/seo/google-maps",
+      "permanent": true
+    },
+    {
       "source": "/linkedin-ads",
       "destination": "/performance-marketing/linkedin-ads",
       "permanent": true
@@ -894,16 +1244,6 @@
     {
       "source": "/content-marketing",
       "destination": "/content-marketing/strategia",
-      "permanent": true
-    },
-    {
-      "source": "/blog/seo-ecommerce",
-      "destination": "https://fotz.pl/pozycjonowanie-sklepow-internetowych-poznan/",
-      "permanent": true
-    },
-    {
-      "source": "/blog/seo-lokalne-poznan-poradnik",
-      "destination": "https://fotz.pl/pozycjonowanie-lokalne/",
       "permanent": true
     },
     {
@@ -1022,11 +1362,6 @@
       "permanent": true
     },
     {
-      "source": "/blog/seo-dla-sklepow-internetowych",
-      "destination": "https://fotz.pl/pozycjonowanie-sklepow-internetowych-poznan/",
-      "permanent": true
-    },
-    {
       "source": "/blog/automatyzacja-marketingu",
       "destination": "/blog/marketing-automation",
       "permanent": true
@@ -1049,11 +1384,6 @@
     {
       "source": "/blog/branding-startupy",
       "destination": "/blog/branding-dla-startupow",
-      "permanent": true
-    },
-    {
-      "source": "/blog/ile-kosztuje-strona",
-      "destination": "https://fotz.pl/strony-internetowe/ile-kosztuje-strona-internetowa/",
       "permanent": true
     },
     {
@@ -1112,23 +1442,8 @@
       "permanent": true
     },
     {
-      "source": "/blog/google-ads-poradnik",
-      "destination": "https://fotz.pl/google-ads-poznan/",
-      "permanent": true
-    },
-    {
-      "source": "/blog/seo-lokalne-poznan",
-      "destination": "https://fotz.pl/pozycjonowanie-lokalne/",
-      "permanent": true
-    },
-    {
       "source": "/blog/budzet-marketingowy",
       "destination": "/blog/budzet-marketingowy-planowanie",
-      "permanent": true
-    },
-    {
-      "source": "/blog/koszt-strony-internetowej",
-      "destination": "https://fotz.pl/strony-internetowe/ile-kosztuje-strona-internetowa/",
       "permanent": true
     },
     {
@@ -1167,118 +1482,8 @@
       "permanent": true
     },
     {
-      "source": "/case-study-enea",
-      "destination": "https://fotz.pl/project/strona-internetowa-dla-enea-stadion-poznan/",
-      "permanent": true
-    },
-    {
-      "source": "/case-study-fps",
-      "destination": "https://fotz.pl/project/strona-internetowa-dla-fps-fabryka-pojazdow-szynowych-poznan/",
-      "permanent": true
-    },
-    {
-      "source": "/case-study-rppg",
-      "destination": "https://fotz.pl/project/strona-internetowa-dla-firmy-rppg-rada-polskich-przedsiebiorcow-globalnych/",
-      "permanent": true
-    },
-    {
-      "source": "/case-study-verthe",
-      "destination": "https://fotz.pl/project/strona-internetowa-dla-verthe/",
-      "permanent": true
-    },
-    {
-      "source": "/case-study-victory-cars",
-      "destination": "https://fotz.pl/project/strona-internetowa-dla-salonu-aut-luksusowych/",
-      "permanent": true
-    },
-    {
-      "source": "/case-study-przedszkole",
-      "destination": "https://fotz.pl/project/strona-internetowa-dla-dla-publicznego-przedszkola-mali-przyjaciele/",
-      "permanent": true
-    },
-    {
-      "source": "/case-study-cute-dumpling",
-      "destination": "https://fotz.pl/portfolio-fotz/",
-      "permanent": true
-    },
-    {
-      "source": "/case-study-klagem",
-      "destination": "https://fotz.pl/project/strona-internetowa-dla-firmy-klagem/",
-      "permanent": true
-    },
-    {
-      "source": "/case-study-mechanica",
-      "destination": "https://fotz.pl/project/strona-internetowa-dla-auto-spa-stary-browar-2/",
-      "permanent": true
-    },
-    {
-      "source": "/case-study-gierki",
-      "destination": "https://fotz.pl/project/strona-internetowa-dla-firmy-gierki-activity-bar/",
-      "permanent": true
-    },
-    {
-      "source": "/case-study-graf",
-      "destination": "https://fotz.pl/project/strona-internetowa-dla-firmy-tapicerskiej/",
-      "permanent": true
-    },
-    {
-      "source": "/case-study-fabryka-virali",
-      "destination": "https://fotz.pl/portfolio-fotz/",
-      "permanent": true
-    },
-    {
-      "source": "/case-study-friendly-gas",
-      "destination": "https://fotz.pl/project/strona-internetowa-dla-firmy-friendly-gas/",
-      "permanent": true
-    },
-    {
-      "source": "/case-study-celsjusz",
-      "destination": "https://fotz.pl/project/strona-internetowa-dla-firmy-oze/",
-      "permanent": true
-    },
-    {
-      "source": "/case-study-sookar",
-      "destination": "https://fotz.pl/project/strona-internetowa-dla-sprzedazy-luksusowych-aut/",
-      "permanent": true
-    },
-    {
-      "source": "/case-study-stageplan",
-      "destination": "https://fotz.pl/project/strona-internetowa-dla-firmy-od-techniki-scenicznej/",
-      "permanent": true
-    },
-    {
-      "source": "/case-study-apartamenty",
-      "destination": "https://fotz.pl/project/apartamenty-chorwacja/",
-      "permanent": true
-    },
-    {
-      "source": "/case-study-lauvjah",
-      "destination": "https://fotz.pl/project/strona-internetowa-dla-firmy-transportowej/",
-      "permanent": true
-    },
-    {
-      "source": "/realizacje/fps",
-      "destination": "https://fotz.pl/project/strona-internetowa-dla-fps-fabryka-pojazdow-szynowych-poznan/",
-      "permanent": true
-    },
-    {
-      "source": "/realizacje/graf",
-      "destination": "https://fotz.pl/project/strona-internetowa-dla-firmy-tapicerskiej/",
-      "permanent": true
-    },
-    {
       "source": "/login",
       "destination": "/zasoby",
-      "permanent": true
-    },
-    {
-      "source": "/agencja-social-media-poznan",
-      "destination": "https://fotz.pl/agencja-social-media-poznan-marketing-i-reklama-facebook/",
-      "permanent": true
-    },
-    {
-      "source": "/landing-page",
-      "destination": "https://fotz.pl/strony-internetowe/",
       "permanent": true
     },
     {
@@ -1322,51 +1527,6 @@
       "permanent": true
     },
     {
-      "source": "/social-media/meta",
-      "destination": "https://fotz.pl/reklama-na-facebooku-poznan/",
-      "permanent": true
-    },
-    {
-      "source": "/uslugi/seo",
-      "destination": "https://fotz.pl/pozycjonowanie-stron-poznan/",
-      "permanent": true
-    },
-    {
-      "source": "/uslugi/seo/:path*",
-      "destination": "https://fotz.pl/pozycjonowanie-stron-poznan/",
-      "permanent": true
-    },
-    {
-      "source": "/uslugi/google-ads",
-      "destination": "https://fotz.pl/google-ads-poznan/",
-      "permanent": true
-    },
-    {
-      "source": "/uslugi/google-ads/:path*",
-      "destination": "https://fotz.pl/google-ads-poznan/",
-      "permanent": true
-    },
-    {
-      "source": "/uslugi/strony-www",
-      "destination": "https://fotz.pl/strony-internetowe/",
-      "permanent": true
-    },
-    {
-      "source": "/uslugi/strony-www/:path*",
-      "destination": "https://fotz.pl/strony-internetowe/",
-      "permanent": true
-    },
-    {
-      "source": "/uslugi/social-media",
-      "destination": "https://fotz.pl/prowadzenie-social-media/",
-      "permanent": true
-    },
-    {
-      "source": "/uslugi/social-media/:path*",
-      "destination": "https://fotz.pl/prowadzenie-social-media/",
-      "permanent": true
-    },
-    {
       "source": "/uslugi/copywriting",
       "destination": "/content-marketing/copywriting-landing",
       "permanent": true
@@ -1374,11 +1534,6 @@
     {
       "source": "/uslugi/copywriting/:path*",
       "destination": "/content-marketing/copywriting-landing",
-      "permanent": true
-    },
-    {
-      "source": "/portfolio",
-      "destination": "https://fotz.pl/portfolio-fotz/",
       "permanent": true
     },
     {

@@ -36,3 +36,56 @@ test('maps contain no moved pages, duplicates or retired test articles', () => {
   assert.equal(publishedAnchors(links,doc),doc);
   assert.ok(seen.size > 900);
 });
+
+test('specific aliases precede the city and portfolio patterns and skip all redirect chains', () => {
+  const {redirects} = JSON.parse(read('vercel.json'));
+  const exact = redirects.filter(rule => !rule.has && !rule.missing && !rule.source.includes(':'));
+  let covered = 0;
+  for (const [index, rule] of redirects.entries()) {
+    if (rule.has || rule.missing || !rule.source.includes(':')) continue;
+    if (!rule.destination.includes(':city') && !rule.destination.includes(':path*')) {
+      assert.ok(!Object.hasOwn(links, rule.destination), rule.source);
+      continue;
+    }
+    const token = rule.destination.includes(':city') ? ':city' : ':path*';
+    const prefix = rule.destination.split(token)[0];
+    for (const next of exact) {
+      if (!next.source.startsWith(prefix)) continue;
+      const suffix = next.source.slice(prefix.length);
+      if (token === ':city' && suffix.includes('/')) continue;
+      const source = rule.source.replace(token, suffix);
+      const override = redirects.findIndex(r => !r.has && !r.missing && r.source === source);
+      assert.ok(override >= 0 && override < index, source);
+      assert.equal(redirects[override].destination, next.destination, source);
+      assert.equal(publishedHref(links, source + '?utm_source=campaign#opis'),
+        next.destination + '?utm_source=campaign#opis');
+      covered++;
+    }
+  }
+  assert.ok(covered >= 31);
+  assert.equal(links['/portfolio/mechanica'], links['/realizacje/mechanica']);
+  assert.equal(links['/strony-internetowe-kielce'], '/strony-internetowe/kielce');
+  assert.equal(links['/sklepy-internetowe-poznan'], links['/uslugi/sklepy-internetowe/poznan']);
+});
+
+test('direct fotz.pl moves take precedence over the apex-to-www host redirect', () => {
+  const {redirects} = JSON.parse(read('vercel.json'));
+  const apex = r => r.has?.some(c => c.type === 'host' && c.value === 'fotz-studio.pl');
+  const root = redirects.findIndex(r => apex(r) && r.source === '/');
+  const catchAll = redirects.findIndex(r => apex(r) && r.source === '/:path*');
+  assert.ok(root >= 0 && root < catchAll);
+  assert.equal(redirects[root].destination, 'https://www.fotz-studio.pl/');
+  assert.equal(redirects[catchAll].destination, 'https://www.fotz-studio.pl/:path*');
+  assert.equal(redirects[root].permanent, true);
+  assert.equal(redirects[catchAll].permanent, true);
+  for (const [index, rule] of redirects.entries()) {
+    if (!rule.destination.startsWith('https://fotz.pl/')) continue;
+    assert.ok(!rule.has && !rule.missing && index < catchAll, rule.source);
+    assert.ok(rule.permanent || rule.statusCode === 301, rule.source);
+    assert.notEqual(rule.source, '/');
+    assert.notEqual(rule.source, '/:path*');
+  }
+  for (const path of ['/', '/uslugi', '/blog', '/faq']) {
+    assert.equal(publishedHref(links, path), path);
+  }
+});
