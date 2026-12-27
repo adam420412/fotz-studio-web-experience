@@ -740,6 +740,161 @@
       "statusCode": 301
     },
     {
+      "source": "/portfolio/apartamenty-chorwacja",
+      "destination": "https://fotz.pl/project/apartamenty-chorwacja/",
+      "statusCode": 301
+    },
+    {
+      "source": "/portfolio/celsjusz",
+      "destination": "https://fotz.pl/project/strona-internetowa-dla-firmy-oze/",
+      "statusCode": 301
+    },
+    {
+      "source": "/portfolio/cute-dumpling",
+      "destination": "https://fotz.pl/portfolio-fotz/",
+      "statusCode": 301
+    },
+    {
+      "source": "/portfolio/dawid-edu",
+      "destination": "https://fotz.pl/project/dawid-edu/",
+      "statusCode": 301
+    },
+    {
+      "source": "/portfolio/enea-stadion",
+      "destination": "https://fotz.pl/project/strona-internetowa-dla-enea-stadion-poznan/",
+      "statusCode": 301
+    },
+    {
+      "source": "/portfolio/fabryka-virali",
+      "destination": "https://fotz.pl/portfolio-fotz/",
+      "statusCode": 301
+    },
+    {
+      "source": "/portfolio/fps",
+      "destination": "https://fotz.pl/project/strona-internetowa-dla-fps-fabryka-pojazdow-szynowych-poznan/",
+      "statusCode": 301
+    },
+    {
+      "source": "/portfolio/fps-cegielski",
+      "destination": "https://fotz.pl/project/strona-internetowa-dla-fps-fabryka-pojazdow-szynowych-poznan/",
+      "statusCode": 301
+    },
+    {
+      "source": "/portfolio/fps-poznan",
+      "destination": "https://fotz.pl/project/strona-internetowa-dla-fps-fabryka-pojazdow-szynowych-poznan/",
+      "statusCode": 301
+    },
+    {
+      "source": "/portfolio/friendly-gas",
+      "destination": "https://fotz.pl/project/strona-internetowa-dla-firmy-friendly-gas/",
+      "statusCode": 301
+    },
+    {
+      "source": "/portfolio/gierki",
+      "destination": "https://fotz.pl/project/strona-internetowa-dla-firmy-gierki-activity-bar/",
+      "statusCode": 301
+    },
+    {
+      "source": "/portfolio/graf",
+      "destination": "https://fotz.pl/project/strona-internetowa-dla-firmy-tapicerskiej/",
+      "statusCode": 301
+    },
+    {
+      "source": "/portfolio/graf-tapicerstwo",
+      "destination": "https://fotz.pl/project/strona-internetowa-dla-firmy-tapicerskiej/",
+      "statusCode": 301
+    },
+    {
+      "source": "/portfolio/klagem",
+      "destination": "https://fotz.pl/project/strona-internetowa-dla-firmy-klagem/",
+      "statusCode": 301
+    },
+    {
+      "source": "/portfolio/lauvjah",
+      "destination": "https://fotz.pl/project/strona-internetowa-dla-firmy-transportowej/",
+      "statusCode": 301
+    },
+    {
+      "source": "/portfolio/mechanica",
+      "destination": "https://fotz.pl/project/strona-internetowa-dla-auto-spa-stary-browar-2/",
+      "statusCode": 301
+    },
+    {
+      "source": "/portfolio/przedszkole",
+      "destination": "https://fotz.pl/project/strona-internetowa-dla-dla-publicznego-przedszkola-mali-przyjaciele/",
+      "statusCode": 301
+    },
+    {
+      "source": "/portfolio/rppg",
+      "destination": "https://fotz.pl/project/strona-internetowa-dla-firmy-rppg-rada-polskich-przedsiebiorcow-globalnych/",
+      "statusCode": 301
+    },
+    {
+      "source": "/portfolio/sookar",
+      "destination": "https://fotz.pl/project/strona-internetowa-dla-sprzedazy-luksusowych-aut/",
+      "statusCode": 301
+    },
+    {
+      "source": "/portfolio/stageplan",
+      "destination": "https://fotz.pl/project/strona-internetowa-dla-firmy-od-techniki-scenicznej/",
+      "statusCode": 301
+    },
+    {
+      "source": "/portfolio/verthe",
+      "destination": "https://fotz.pl/project/strona-internetowa-dla-verthe/",
+      "statusCode": 301
+    },
+    {
+      "source": "/portfolio/victory-cars",
+      "destination": "https://fotz.pl/project/strona-internetowa-dla-salonu-aut-luksusowych/",
+      "statusCode": 301
+    },
+    {
+      "source": "/portfolio/wsb-merito",
+      "destination": "https://fotz.pl/project/wsb-merito/",
+      "statusCode": 301
+    },
+    {
+      "source": "/sklepy-internetowe-poznan",
+      "destination": "https://fotz.pl/sklepy-internetowe-poznan/",
+      "statusCode": 301
+    },
+    {
+      "source": "/strony-internetowe-ecommerce",
+      "destination": "https://fotz.pl/sklepy-internetowe-poznan/",
+      "statusCode": 301
+    },
+    {
+      "source": "/strony-internetowe-gdansk",
+      "destination": "https://fotz.pl/strony-internetowe-gdansk/",
+      "statusCode": 301
+    },
+    {
+      "source": "/strony-internetowe-kielce",
+      "destination": "/strony-internetowe/kielce",
+      "statusCode": 301
+    },
+    {
+      "source": "/strony-internetowe-poznan",
+      "destination": "https://fotz.pl/",
+      "statusCode": 301
+    },
+    {
+      "source": "/strony-internetowe-warszawa",
+      "destination": "https://fotz.pl/strony-internetowe-warszawa/",
+      "statusCode": 301
+    },
+    {
+      "source": "/strony-internetowe-wielkopolska",
+      "destination": "https://fotz.pl/",
+      "statusCode": 301
+    },
+    {
+      "source": "/strony-internetowe-wroclaw",
+      "destination": "https://fotz.pl/strony-internetowe-wroclaw/",
+      "statusCode": 301
+    },
+    {
       "source": "/",
       "has": [
         {

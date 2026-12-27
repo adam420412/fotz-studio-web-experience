@@ -36,3 +36,34 @@ test('maps contain no moved pages, duplicates or retired test articles', () => {
   assert.equal(publishedAnchors(links,doc),doc);
   assert.ok(seen.size > 900);
 });
+
+test('specific aliases precede the city and portfolio patterns and skip all redirect chains', () => {
+  const {redirects} = JSON.parse(read('vercel.json'));
+  const exact = redirects.filter(rule => !rule.has && !rule.missing && !rule.source.includes(':'));
+  let covered = 0;
+  for (const [index, rule] of redirects.entries()) {
+    if (rule.has || rule.missing || !rule.source.includes(':')) continue;
+    if (!rule.destination.includes(':city') && !rule.destination.includes(':path*')) {
+      assert.ok(!Object.hasOwn(links, rule.destination), rule.source);
+      continue;
+    }
+    const token = rule.destination.includes(':city') ? ':city' : ':path*';
+    const prefix = rule.destination.split(token)[0];
+    for (const next of exact) {
+      if (!next.source.startsWith(prefix)) continue;
+      const suffix = next.source.slice(prefix.length);
+      if (token === ':city' && suffix.includes('/')) continue;
+      const source = rule.source.replace(token, suffix);
+      const override = redirects.findIndex(r => !r.has && !r.missing && r.source === source);
+      assert.ok(override >= 0 && override < index, source);
+      assert.equal(redirects[override].destination, next.destination, source);
+      assert.equal(publishedHref(links, source + '?utm_source=campaign#opis'),
+        next.destination + '?utm_source=campaign#opis');
+      covered++;
+    }
+  }
+  assert.ok(covered >= 31);
+  assert.equal(links['/portfolio/mechanica'], links['/realizacje/mechanica']);
+  assert.equal(links['/strony-internetowe-kielce'], '/strony-internetowe/kielce');
+  assert.equal(links['/sklepy-internetowe-poznan'], links['/uslugi/sklepy-internetowe/poznan']);
+});
