@@ -11,6 +11,8 @@ import { LanguageProvider } from '@/contexts/LanguageContext';
 import App from './App';
 import { hydratedPages } from '@/lib/hydrated-pages';
 import { blogBootstrap, serializeBlogBootstrap } from '@/lib/blog-bootstrap.mjs';
+import { links } from 'virtual:consolidated-routes';
+import { publishedAnchors } from '@/lib/published-links.mjs';
 import { decodeRenderedHtml } from '@/lib/decode-rendered-html.mjs';
 
 const pages = import.meta.glob('./pages/**/*.tsx');
@@ -46,7 +48,7 @@ export async function renderPage(file: string, url: string, articles: Array<Reco
       clearTimeout(timeout);
       client.clear();
       try {
-        resolve({body: decodeRenderedHtml(chunks), scripts: context.helmet?.script.toString() || '', hydrate, bootstrap: bootstrap ? serializeBlogBootstrap(bootstrap) : ''});
+        resolve({body: publishedAnchors(links, decodeRenderedHtml(chunks)), scripts: context.helmet?.script.toString() || '', hydrate, bootstrap: bootstrap ? serializeBlogBootstrap(bootstrap) : ''});
       } catch (error) {
         reject(error);
       }

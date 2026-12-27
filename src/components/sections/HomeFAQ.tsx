@@ -1,5 +1,5 @@
 import { useId, useState } from "react";
-import { Link } from "react-router-dom";
+import { Link } from "@/components/layout/PublishedLink";
 import { useLanguage } from "@/contexts/LanguageContext";
 import { FAQSchema } from "@/components/seo/StructuredData";
 import { ChevronDown } from "lucide-react";
@@ -21,7 +21,7 @@ export function HomeFAQ() {
     },
     {
       question: t("Czy pracujecie tylko w Poznaniu?", "Do you only work in Poznań?"),
-      answer: t("Pracujemy zdalnie; nie prowadzimy biura otwartego dla odwiedzających. Strony, strategię i obsługę marketingową możemy realizować zdalnie. Miejsce nagrań i ewentualny dojazd ustalamy przed wyceną.", "We work remotely. Meetings require an agreed time and location. Website and marketing work can be delivered remotely. We agree filming locations and travel before quoting."),
+      answer: t("Pracujemy z firmami z całej Polski. Współpracę nad stroną i kampanią możemy prowadzić online. Przed wyceną nagrań ustalamy lokalizację i koszt dojazdu.", "We work with companies across Poland. We can collaborate on websites and campaigns online. Before quoting for filming, we agree on the location and travel costs."),
       link: { text: t("Dane kontaktowe", "Contact details"), url: "/kontakt" },
     },
     {

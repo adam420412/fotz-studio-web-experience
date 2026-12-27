@@ -81,7 +81,20 @@ test('live sitemap retains reviewed paths and dates, appends new publications on
   const response=await serveBlogSitemap(new Request('https://www.fotz-studio.pl/sitemap-blog.xml'),{config,baseXml,fetcher:async()=>Response.json(articles)});
   assert.equal(response.status,200);assert.match(response.headers.get('content-type'),/application\/xml/);
   const failed=await serveBlogSitemap(new Request('https://www.fotz-studio.pl/sitemap-blog.xml'),{config,baseXml,fetcher:async()=>new Response('',{status:503}),logError:()=>{}});
-  assert.equal(failed.status,503);assert.equal(failed.headers.get('cache-control'),'no-store');
+  assert.equal(failed.status,200);assert.equal(failed.headers.get('cache-control'),'no-store');
+  assert.equal(failed.headers.get('x-fotz-content'),'reviewed-snapshot');
+  assert.match(await failed.text(),/starszy-poradnik/);
+});
+
+test('a filtered snapshot omits redirects and a corrupt snapshot is never a successful sitemap', async()=>{
+  const xml=baseXml.replace('</urlset>', '<url><loc>https://www.fotz-studio.pl/blog/moved</loc></url></urlset>');
+  const options={config,baseXml:xml,redirected:new Set(['/blog/moved']),fetcher:async()=>{throw new Error('offline');},logError:()=>{}};
+  const get=await serveBlogSitemap(request(),options);
+  const body=await get.text();
+  assert.equal(get.status,200);assert.match(body,/starszy-poradnik/);assert.doesNotMatch(body,/moved/);
+  const head=await serveBlogSitemap(request('HEAD'),options);
+  assert.equal(head.status,200);assert.equal(await head.text(),'');
+  assert.equal((await serveBlogSitemap(request(),{...options,baseXml:'bad'})).status,503);
 });
 
 test('public sitemap fetch paginates instead of silently dropping entries past the API row limit',async()=>{

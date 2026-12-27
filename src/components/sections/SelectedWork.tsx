@@ -1,4 +1,5 @@
-import { Link, useLocation } from "react-router-dom";
+import { Link } from "@/components/layout/PublishedLink";
+import { useLocation } from "react-router-dom";
 import { ArrowUpRight } from "lucide-react";
 import { workCollections, workImages } from "@/data/selected-work.mjs";
 import imageVariants from "@/data/selected-work-images.json";

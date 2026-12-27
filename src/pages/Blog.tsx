@@ -1,7 +1,7 @@
 import { getOwnPhoto } from "@/lib/own-photos.mjs";
 import { motion } from "framer-motion";
 import { useState, useMemo } from "react";
-import { Link } from "react-router-dom";
+import { Link } from "@/components/layout/PublishedLink";
 import { ArrowRight, Calendar, Clock, User, Search, X } from "lucide-react";
 import { Layout } from "@/components/layout/Layout";
 import { Button } from "@/components/ui/button";

@@ -1,3 +1,5 @@
+import { links } from "virtual:consolidated-routes";
+import { publishedAnchors } from "@/lib/published-links.mjs";
 import { useParams } from "react-router-dom";
 import NotFound from "./NotFound";
 import { Helmet } from "react-helmet-async";
@@ -7,7 +9,7 @@ import { BreadcrumbSchema, ArticleSchema } from "@/components/seo/StructuredData
 import { useBlogArticle } from "@/hooks/useBlogArticles";
 import { Skeleton } from "@/components/ui/skeleton";
 import { ArrowLeft, Calendar, Clock } from "lucide-react";
-import { Link } from "react-router-dom";
+import { Link } from "@/components/layout/PublishedLink";
 import { Button } from "@/components/ui/button";
 import { formatBlogDate } from "@/lib/blog-bootstrap.mjs";
 import { getBlogImage } from "@/lib/blog-images.mjs";
@@ -199,7 +201,7 @@ export default function BlogArticleDynamic() {
                 prose-blockquote:border-primary prose-blockquote:text-muted-foreground"
               dangerouslySetInnerHTML={{
                 // Replace any <h1> tags in CMS content with <h2> to avoid duplicate H1 on page
-                __html: prepareBlogHtml(article.content_html, article.slug),
+                __html: publishedAnchors(links, prepareBlogHtml(article.content_html, article.slug)),
               }}
             />
           )}

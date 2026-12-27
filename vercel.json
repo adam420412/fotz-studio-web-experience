@@ -266,7 +266,7 @@
     },
     {
       "source": "/realizacje/mechanica",
-      "destination": "https://fotz.pl/project/strona-internetowa-dla-dkmachines/",
+      "destination": "https://fotz.pl/project/strona-internetowa-dla-auto-spa-stary-browar-2/",
       "statusCode": 301
     },
     {
@@ -683,6 +683,61 @@
       "source": "/blog/customer-health-score-co-to-jest-jak-zbudowac",
       "destination": "/blog/customer-health-score-co-to",
       "permanent": true
+    },
+    {
+      "source": "/blog/agencja-social-media-poznan",
+      "destination": "https://fotz.pl/agencja-social-media-poznan-marketing-i-reklama-facebook/",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/czym-sa-kampanie-reklamowe-i-jak-skutecznie-je-prowadzic",
+      "destination": "https://fotz.pl/kampanie-reklamowe/",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/koszt-produkcji-wideo",
+      "destination": "https://fotz.pl/film-i-fotografia-dla-firm/ile-kosztuje-film-promocyjny/",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/strona-www-cena-jak-obnizyc-koszty-i-zwiekszyc-zwrot",
+      "destination": "https://fotz.pl/strony-internetowe/ile-kosztuje-strona-internetowa/",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/koszt-prowadzenia-strony-internetowej",
+      "destination": "https://fotz.pl/strony-internetowe/ile-kosztuje-strona-internetowa/",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/wordpress-vs-strona-na-zamowienie",
+      "destination": "https://fotz.pl/strony-internetowe/kreator-stron-czy-agencja/",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/reklama-na-facebooku-poznan-4",
+      "destination": "https://fotz.pl/reklama-na-facebooku-poznan/",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/seo-dla-sklepu-internetowego",
+      "destination": "https://fotz.pl/pozycjonowanie-sklepow-internetowych-poznan/",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/seo-ecommerce-poradnik",
+      "destination": "https://fotz.pl/pozycjonowanie-sklepow-internetowych-poznan/",
+      "statusCode": 301
+    },
+    {
+      "source": "/realizacje/fps-poznan",
+      "destination": "https://fotz.pl/project/strona-internetowa-dla-fps-fabryka-pojazdow-szynowych-poznan/",
+      "statusCode": 301
+    },
+    {
+      "source": "/sitemap.xml",
+      "destination": "/sitemap-index.xml",
+      "statusCode": 301
     },
     {
       "source": "/",
@@ -1153,7 +1208,7 @@
     },
     {
       "source": "/case-study-mechanica",
-      "destination": "https://fotz.pl/project/strona-internetowa-dla-dkmachines/",
+      "destination": "https://fotz.pl/project/strona-internetowa-dla-auto-spa-stary-browar-2/",
       "permanent": true
     },
     {

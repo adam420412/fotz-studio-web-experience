@@ -4,6 +4,7 @@ import path from "path";
 import { existsSync, readFileSync } from "node:fs";
 import { componentTagger } from "lovable-tagger";
 import viteCompression from "vite-plugin-compression";
+import { publishedLinks } from "./src/lib/published-links.mjs";
 import { consolidatedRoutes } from "./src/lib/consolidated-routes.mjs";
 
 // Pages moved to fotz.pl, read from vercel.json so the app and the hosting
@@ -15,7 +16,8 @@ const consolidatedRoutesPlugin = (): Plugin => ({
     if (id !== "\0virtual:consolidated-routes") return null;
     const hosting = path.resolve(__dirname, "vercel.json");
     this.addWatchFile(hosting);
-    return `export default ${JSON.stringify(consolidatedRoutes(JSON.parse(readFileSync(hosting, "utf8")).redirects))};`;
+    const { redirects } = JSON.parse(readFileSync(hosting, "utf8"));
+    return `export default ${JSON.stringify(consolidatedRoutes(redirects))}; export const links = ${JSON.stringify(publishedLinks(redirects))};`;
   },
 });
 
