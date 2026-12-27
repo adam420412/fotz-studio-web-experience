@@ -35,7 +35,7 @@ test('withdrawn podcast URLs return 410 without the old offer, schema or SPA fal
     assert.equal((body.match(/<h1>/g) || []).length, 1);
     assert.doesNotMatch(body, /<script|canonical|application\/ld\+json|350|600|Shure|Rode/i);
     assert.match(body, /href="\/"/);
-    assert.match(body, /href="\/kontakt"/);
+    assert.match(body, /href="https:\/\/fotz\.pl\/kontakt\/"/);
   }
   assert.equal(requests.length, 0, 'Retirement response must not depend on a second fetch');
   const head = await middleware(new Request('https://www.fotz-studio.pl/uslugi/studio-podcastowe', { method: 'HEAD' }));
@@ -66,7 +66,7 @@ test('unknown blog and social media slugs return a useful, standalone 404 for GE
       assert.match(body, /<h1>Strona nie istnieje<\/h1>/);
       assert.match(body, /<meta name="robots" content="noindex/);
       assert.match(body, /href="\/"/);
-      assert.match(body, /href="\/kontakt"/);
+      assert.match(body, /href="https:\/\/fotz\.pl\/kontakt\/"/);
       assert.doesNotMatch(body, /<script|canonical|application\/ld\+json/);
     }
   }
