@@ -1,3 +1,4 @@
+import { publishedLinks, publishedAnchors } from '../src/lib/published-links.mjs';
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import fs from 'node:fs';
@@ -82,7 +83,10 @@ test('article UI retains cached content on refresh failure and offers retry on a
   const require = createRequire(import.meta.url);
   let state = {data:sample,isLoading:false,error:new Error('offline')}, retries=0;
   const mocks = {
-    'react-router-dom': {useParams:()=>({slug:sample.slug}), Link:'a'},
+    'react-router-dom': {useParams:()=>({slug:sample.slug})},
+    'virtual:consolidated-routes':{links:publishedLinks(require('../vercel.json').redirects)},
+    '@/components/layout/PublishedLink':{Link:'a'},
+    '@/lib/published-links.mjs':{publishedAnchors},
     './NotFound': {default:'not-found'},
     'react-helmet-async': {Helmet:'head'},
     '@/components/layout/Layout':{Layout:'layout'},

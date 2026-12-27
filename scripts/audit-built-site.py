@@ -13,6 +13,16 @@ OUT.mkdir(parents=True, exist_ok=True)
 SITE_ORIGIN = 'https://www.fotz-studio.pl'
 DIST = Path(os.environ.get('FOTZ_BUILD_DIR', ROOT / 'dist'))
 CMS_PATHS = {'/blog/'+article['slug'] for article in json.loads((ROOT/'src/data/blog-content.json').read_text())['articles']}
+config=json.loads((ROOT/'vercel.json').read_text())
+published_targets={'https://fotz.pl/project/strona-internetowa-dla-ipersonel/'}
+published_targets.update(r['destination'] for r in config['redirects']
+                         if r['destination'].startswith('https://fotz.pl/') and 'has' not in r and ':' not in r['source'])
+def approved_anchor(match):
+    url=match.group(3)
+    if re.split(r'[?#]', url, maxsplit=1)[0] in published_targets:
+        return match.group(1)+match.group(2)
+    return match.group(0)
+
 class Head(HTMLParser):
     def __init__(self):
         super().__init__(convert_charrefs=True); self.titles=[]; self.current=None; self.meta=defaultdict(list); self.canonical=[]; self.links=[]; self.h1_count=0; self.hydrate_path=None
@@ -64,9 +74,9 @@ def inspect(html, check_local_assets=True):
         except (ValueError,KeyError,TypeError): issues.append('invalid CMS bootstrap JSON')
     # Website URLs in rendered markup and schema must not use the old domain.
     rendered_html=re.sub(bootstrap_pattern, '', html)
-    # An explicit portfolio reference on the separately maintained fotz.pl site is allowed.
-    # Canonicals, schema URLs and every other old-domain URL remain checked.
-    rendered_html=rendered_html.replace('href="https://fotz.pl/project/strona-internetowa-dla-ipersonel/"', '')
+    # Only public anchor destinations moved per vercel.json may use fotz.pl.
+    # Keep checking canonical, schema, asset and unrecognized links.
+    rendered_html=re.sub(r'''(<a\b[^>]*?\shref\s*=\s*(["']))([^"']*)\2''', approved_anchor, rendered_html, flags=re.I)
     if re.search(r'https?://(?:www\.)?fotz\.pl(?=[/\s\"\'<>?#]|$)', rendered_html):issues.append('old website URL in generated HTML')
     if not noindex:
         body = re.search(r'<!-- fotz-body:start -->([\s\S]*?)<!-- fotz-body:end -->', html)
@@ -108,7 +118,6 @@ for file in sorted((ROOT/'public').glob('sitemap-*.xml')):
         sitemaps.append({'file':file.name,'url':url})
 counts=Counter(r['url'] for r in sitemaps)
 by_path={p['path']:p for p in pages}
-config=json.loads((ROOT/'vercel.json').read_text())
 redirects={r['source'] for r in config['redirects'] if ':' not in r['source'] and 'has' not in r}
 static_pages={'/mapa-strony'}
 # Inspect rendered links too: source scanning misses generated city URLs and CMS HTML.
@@ -126,7 +135,10 @@ for page in pages:
         if url.netloc not in ('www.fotz-studio.pl','fotz-studio.pl'): continue
         target=unquote(url.path).rstrip('/') or '/'
         checked_links+=1
-        if target in known_paths or target in redirects or target in static_pages: continue
+        if target in redirects:
+            link_issues.append({'page':page['path'],'href':href,'target':target,'issue':'rendered link to a redirect'})
+            continue
+        if target in known_paths or target in static_pages: continue
         if (DIST/target.lstrip('/')).is_file() or (DIST/target.lstrip('/')/'index.html').is_file(): continue
         if target.startswith('/akademia/'): continue
         link_issues.append({'page':page['path'],'href':href,'target':target})

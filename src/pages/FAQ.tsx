@@ -2,9 +2,8 @@ import { Layout } from "@/components/layout/Layout";
 import { motion } from "framer-motion";
 import { SEOHead } from "@/components/seo/SEOHead";
 import { Badge } from "@/components/ui/badge";
-import { Accordion, AccordionContent, AccordionItem, AccordionTrigger } from "@/components/ui/accordion";
 import { HelpCircle, MessageCircle, Phone, Mail, Globe, Palette, TrendingUp, Video, ShoppingCart, Users, MapPin } from "lucide-react";
-import { Link } from "react-router-dom";
+import { Link } from "@/components/layout/PublishedLink";
 import { Button } from "@/components/ui/button";
 import { FAQSchema, OrganizationSchema} from "@/components/seo/StructuredData";
 
@@ -21,7 +20,7 @@ const faqCategories = [
       },
       {
         question: "Gdzie działa FOTZ Studio i jak umówić spotkanie?",
-        answer: "Pracujemy zdalnie. Adres rejestrowy: Poznańska 117/11, 62-023 Kamionki. Nie prowadzimy biura otwartego dla odwiedzających. Termin oraz miejsce spotkania ustalamy indywidualnie.",
+        answer: "Spotykamy się online lub u Ciebie w firmie. Na zdjęcia i nagrania przyjeżdżamy z własnym sprzętem. Adres rejestrowy spółki to ul. Poznańska 117/11, 62-023 Kamionki.",
       },
       {
         question: "Dla jakich branż pracujecie?",
@@ -40,7 +39,7 @@ const faqCategories = [
     questions: [
       {
         question: "Ile kosztuje strona internetowa?",
-        answer: "Ceny stron internetowych zaczynają się od około 3000 zł za prostą stronę wizytówkę, przez 5000-10000 zł za rozbudowane strony firmowe, do 15000+ zł za sklepy internetowe i zaawansowane platformy. Dokładna wycena zależy od funkcjonalności, ilości podstron i indywidualnych wymagań.",
+        answer: "Indywidualną stronę firmową projektujemy od 6 000 zł netto. Sklep na gotowym motywie kosztuje od 3 000 zł netto, z własnym projektem od 6 000 zł netto, a z integracjami od 10 000 zł netto.",
       },
       {
         question: "Jak długo trwa stworzenie strony internetowej?",
@@ -63,7 +62,7 @@ const faqCategories = [
     questions: [
       {
         question: "Ile kosztuje prowadzenie social media?",
-        answer: "Pakiety prowadzenia social media zaczynają się od 1500 zł/mies za podstawowy pakiet (8 postów + stories). Pakiet Business to 2500-4000 zł/mies (16 postów + reelsy). Kompleksowa obsługa z tworzeniem treści video to 5000+ zł/mies. Ceny zależą od ilości platform i zakresu usług.",
+        answer: "Stała obsługa social media zaczyna się od 3 900 zł netto miesięcznie. W pierwszym pakiecie planujemy jedną sesję i od sześciu do ośmiu rolek w miesiącu, prowadzimy profile i raportujemy wyniki.",
       },
       {
         question: "Jakie platformy social media obsługujecie?",
@@ -86,7 +85,7 @@ const faqCategories = [
     questions: [
       {
         question: "Jaki budżet reklamowy potrzebuję na start?",
-        answer: "Rekomendujemy minimalny budżet reklamowy od 2000 zł/mies na platformę (Facebook/Instagram Ads lub Google Ads). Do tego dochodzi koszt obsługi kampanii. Optymalny budżet na start to 3000-5000 zł/mies, który pozwala na zebranie wystarczającej ilości danych do optymalizacji.",
+        answer: "Prowadzenie kampanii kosztuje od 1 500 zł netto miesięcznie. Na emisję reklam przeznacz co najmniej 3 000 zł miesięcznie. Ten budżet rozliczasz z platformą reklamową.",
       },
       {
         question: "Google Ads czy Facebook Ads - co wybrać?",
@@ -242,25 +241,24 @@ export default function FAQ() {
                   </h2>
                 </div>
 
-                <Accordion type="single" collapsible className="space-y-3">
+                <div className="space-y-3">
                   {category.questions.map((faq, index) => (
-                    <AccordionItem
+                    <details
                       key={index}
-                      value={`${category.id}-${index}`}
-                      className="bg-card border border-border rounded-xl px-6 data-[state=open]:border-primary/30"
+                      className="bg-card border border-border rounded-xl px-6 open:border-primary/30"
                     >
-                      <AccordionTrigger className="text-left hover:no-underline py-5">
-                        <span className="text-foreground font-medium pr-4">{faq.question}</span>
-                      </AccordionTrigger>
-                      <AccordionContent className="text-muted-foreground pb-5 leading-relaxed">
+                      <summary className="cursor-pointer text-left py-5 font-medium text-foreground">
+                        {faq.question}
+                      </summary>
+                      <div className="text-sm text-muted-foreground pb-5 leading-relaxed">
                         {faq.answer}
                         {faq.link && (
                           <> <Link to={faq.link} className="text-primary hover:underline">Dowiedz się więcej</Link>.</>
                         )}
-                      </AccordionContent>
-                    </AccordionItem>
+                      </div>
+                    </details>
                   ))}
-                </Accordion>
+                </div>
               </motion.div>
             ))}
           </div>
@@ -331,17 +329,10 @@ export default function FAQ() {
               Jak długo trwa pozycjonowanie SEO? Ile kosztuje marketing online?
             </h2>
             <p className="text-muted-foreground mb-4">
-              Pozycjonowanie SEO to proces długoterminowy — pierwsze efekty widoczne
-              są zwykle po 3-6 miesiącach, pełne efekty po 6-12 miesiącach systematycznej
-              pracy. Koszt SEO dla małej firmy to 800-2000 zł miesięcznie. To inwestycja,
-              która procentuje latami — w przeciwieństwie do reklam płatnych, ruch
-              organiczny jest bezpłatny i trwały.
+              Obsługa SEO kosztuje od 2 500 zł netto miesięcznie. Termin pierwszych efektów zależy od stanu witryny, liczby podstron, konkurencji i tempa wprowadzania zmian.
             </p>
             <p className="text-muted-foreground mb-6">
-              Kampanie Google Ads mogą dać efekty niemal natychmiastowo — od uruchomienia
-              do pierwszych zapytań to kwestia dni. Koszt obsługi kampanii Google Ads
-              w Fotz Studio to od 500 zł miesięcznie, budżet reklamowy ustalamy
-              z klientem indywidualnie.
+              Za prowadzenie Google Ads zapłacisz od 1 500 zł netto miesięcznie. Osobno zaplanuj co najmniej 3 000 zł miesięcznie na emisję reklam.
             </p>
 
             <h2 className="text-3xl font-heading font-bold mb-6">
@@ -356,9 +347,7 @@ export default function FAQ() {
             </p>
             <p className="text-muted-foreground">
               Fotz Studio oferuje bezpłatną konsultację przed nawiązaniem współpracy —
-              możesz zadać wszystkie pytania, zanim podejmiesz decyzję. Pracujemy
-              na umowach miesięcznych bez długich zobowiązań, bo jesteśmy pewni
-              jakości naszych usług.
+              możesz zadać wszystkie pytania, zanim podejmiesz decyzję. Okres współpracy i warunki rozliczenia uzgadniamy przed rozpoczęciem projektu.
             </p>
           
             <div className="mt-8 pt-6 border-t border-border/40 flex flex-wrap gap-x-6 gap-y-2">

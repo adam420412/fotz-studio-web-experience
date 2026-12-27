@@ -42,7 +42,7 @@ const retiredPodcastHtml = `<!doctype html>
 </style></head><body><main>
 <p class="brand">FOTZ STUDIO</p><h1>${retiredPodcast.heading}</h1>
 <p>${retiredPodcast.description}</p>
-<nav aria-label="Dalsza nawigacja"><a href="/">Strona główna</a><a href="/kontakt">Kontakt</a></nav>
+<nav aria-label="Dalsza nawigacja"><a href="/">Strona główna</a><a href="https://fotz.pl/kontakt/">Kontakt</a></nav>
 </main></body></html>`;
 
 const STATIC_ROUTES: Set<string> = new Set(manifest.staticRoutes);
