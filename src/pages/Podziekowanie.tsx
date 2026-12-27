@@ -13,7 +13,7 @@ import {
   ArrowRight,
   Sparkles
 } from "lucide-react";
-import { Link } from "react-router-dom";
+import { Link } from "@/components/layout/PublishedLink";
 
 // Declare gtag for TypeScript
 declare global {

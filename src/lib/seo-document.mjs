@@ -49,7 +49,7 @@ export function injectMeta(html, metadata) {
   // hidden duplicate headings and links to the rendered page.
   html = html.replace(/<section\s+id="seo-prerender"[^>]*>[\s\S]*?<\/section>\s*/g, '');
   html = html.replace(/<noscript id="seo-fallback">[\s\S]*?<\/noscript>\s*/g, '');
-  const fallback = `<noscript id="seo-fallback"><main style="max-width:70ch;margin:4rem auto;padding:1.5rem"><h1>${meta.title}</h1><p>${meta.description}</p><p>Pełna witryna wymaga JavaScript. Skontaktuj się z nami: <a href="tel:+48790814814">+48 790 814 814</a> · <a href="mailto:adam@fotz.pl">adam@fotz.pl</a>.</p><nav><a href="/">Strona główna</a> · <a href="/uslugi">Usługi</a> · <a href="/kontakt">Kontakt</a></nav></main></noscript>`;
+  const fallback = `<noscript id="seo-fallback"><main style="max-width:70ch;margin:4rem auto;padding:1.5rem"><h1>${meta.title}</h1><p>${meta.description}</p><p>Pełna witryna wymaga JavaScript. Skontaktuj się z nami: <a href="tel:+48790814814">+48 790 814 814</a> · <a href="mailto:adam@fotz.pl">adam@fotz.pl</a>.</p><nav><a href="/">Strona główna</a> · <a href="/uslugi">Usługi</a> · <a href="https://fotz.pl/kontakt/">Kontakt</a></nav></main></noscript>`;
   html = html.replace('<div id="root">', fallback + '<div id="root">');
 
   return html;

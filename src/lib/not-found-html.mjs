@@ -21,5 +21,5 @@ export const notFoundHtml = `<!doctype html>
 <p class="brand">FOTZ STUDIO</p><p class="code" aria-hidden="true">404</p>
 <h1>Strona nie istnieje</h1>
 <p>Nie znaleźliśmy tej strony. Sprawdź adres lub wróć na stronę główną. Jeśli szukasz pomocy przy projekcie, skontaktuj się z nami.</p>
-<nav aria-label="Dalsza nawigacja"><a href="/">Strona główna</a><a href="/kontakt">Kontakt</a></nav>
+<nav aria-label="Dalsza nawigacja"><a href="/">Strona główna</a><a href="https://fotz.pl/kontakt/">Kontakt</a></nav>
 </main></body></html>`;

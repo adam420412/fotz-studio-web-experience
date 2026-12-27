@@ -6,7 +6,7 @@ import { notFoundHtml } from './not-found-html.mjs';
 
 const xml = value => String(value).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;').replace(/'/g, '&apos;');
 const headers = { 'content-type': 'text/html; charset=utf-8', 'cache-control': 'public, max-age=0, s-maxage=60, must-revalidate' };
-const unavailableHtml = '<!doctype html><html lang="pl"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex"><title>Chwilowa przerwa | FOTZ Studio</title><main><h1>Nie udało się wczytać treści</h1><p>Spróbuj ponownie za chwilę lub <a href="/kontakt">skontaktuj się z nami</a>.</p></main></html>';
+const unavailableHtml = '<!doctype html><html lang="pl"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex"><title>Chwilowa przerwa | FOTZ Studio</title><main><h1>Nie udało się wczytać treści</h1><p>Spróbuj ponownie za chwilę lub <a href="https://fotz.pl/kontakt/">skontaktuj się z nami</a>.</p></main></html>';
 
 export function renderBlogDocument(template, rendered, article) {
   const meta = getBlogMetadata(article);

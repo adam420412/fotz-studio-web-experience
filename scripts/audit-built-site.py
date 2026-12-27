@@ -19,7 +19,7 @@ published_targets.update(r['destination'] for r in config['redirects']
                          if r['destination'].startswith('https://fotz.pl/') and 'has' not in r and ':' not in r['source'])
 def approved_anchor(match):
     url=match.group(3)
-    if re.split(r'[?#]', url, 1)[0] in published_targets:
+    if re.split(r'[?#]', url, maxsplit=1)[0] in published_targets:
         return match.group(1)+match.group(2)
     return match.group(0)
 
