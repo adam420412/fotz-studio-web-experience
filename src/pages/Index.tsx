@@ -33,6 +33,23 @@ const Index = () => {
       <OrganizationSchema />
       <Layout workPlacement="manual">
         <HeroV3 />
+        <section aria-labelledby="fotz-showreel-title" className="container mx-auto px-5 pt-10 md:pt-16">
+          <div className="mx-auto max-w-6xl">
+            <div className="mb-5 flex flex-wrap items-baseline justify-between gap-2">
+              <h2 id="fotz-showreel-title" className="text-3xl font-semibold tracking-tight md:text-5xl">Showreel 2026</h2>
+              <a className="text-sm underline underline-offset-4" href="https://youtu.be/64CHN_bLkSs" target="_blank" rel="noopener noreferrer">Obejrzyj na YouTube ↗</a>
+            </div>
+            <video
+              className="block aspect-video w-full rounded-2xl bg-black"
+              width={1920} height={1080} playsInline controls preload="none"
+              aria-label="FOTZ Studio – 76 sekund realizacji filmowych, stron WWW i kampanii"
+              poster="https://fotz.pl/wp-content/plugins/fotz-showreel-2026/kadr.jpg"
+              src="https://fotz.pl/wp-content/uploads/2026/12/fotz-showreel-2026.mp4"
+            >
+              <a href="https://youtu.be/64CHN_bLkSs">Obejrzyj showreel FOTZ Studio na YouTube</a>
+            </video>
+          </div>
+        </section>
         <InstagramProjects compact title="Nasze realizacje. Zobacz je w ruchu." />
         <ServicePaths />
         <ClientMarqueeV3 />
