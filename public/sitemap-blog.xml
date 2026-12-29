@@ -3925,6 +3925,12 @@
     <priority>0.6</priority>
   </url>
   <url>
+    <loc>https://www.fotz-studio.pl/blog/wordpress-vs-strona-na-zamowienie</loc>
+    <lastmod>2026-07-02</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
     <loc>https://www.fotz-studio.pl/blog/wzorce-odpornosci-circuit-breaker-retry-bulkhead-backpressure-resilience4j</loc>
     <lastmod>2026-07-02</lastmod>
     <changefreq>weekly</changefreq>
@@ -4027,6 +4033,7 @@
   <url><loc>https://www.fotz-studio.pl/blog/pozycjonowanie-stron-poznan-4</loc></url>
   <url><loc>https://www.fotz-studio.pl/blog/proces-tworzenia-tresci-seo-dla-firm</loc></url>
   <url><loc>https://www.fotz-studio.pl/blog/prowadzenie-instagrama-dla-firm-sposob-na-skuteczna-marke</loc></url>
+  <url><loc>https://www.fotz-studio.pl/blog/reklama-na-facebooku-poznan-4</loc></url>
   <url><loc>https://www.fotz-studio.pl/blog/reklamy-google-ads-poznan-5</loc></url>
   <url><loc>https://www.fotz-studio.pl/blog/seo-dla-firm-praktyczny-przewodnik-po-optymalizacji</loc></url>
   <url><loc>https://www.fotz-studio.pl/blog/sklep-internetowy-poznan-6</loc></url>

@@ -28,7 +28,8 @@ export function publishedHref(links, href) {
 // Native anchors (including sanitized CMS content) bypass the router. Match
 // only href on anchors, never data-href, image URLs, canonical or metadata.
 export function publishedAnchors(links, html) {
-  return html.replace(/(<a\s[^>]*?\bhref\s*=\s*)(["'])([^"']*)\2/gi,
-    (match, start, quote, href) => /[\w-]href\s*=$/i.test(start.trim()) ? match
-      : start + quote + publishedHref(links, href) + quote);
+  // Consume quoted attribute values as a whole. A data-href before the actual
+  // link, or the text "href=" inside a title, must not hide that link.
+  return html.replace(/(<a(?=\s)(?:[^"'<>]|"[^"]*"|'[^']*')*?\shref\s*=\s*)(["'])([^"']*)\2/gi,
+    (_, start, quote, href) => start + quote + publishedHref(links, href) + quote);
 }

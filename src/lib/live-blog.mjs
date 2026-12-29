@@ -72,6 +72,12 @@ export async function serveBlogSitemap(request, { config, baseXml, redirected, f
   try {
     const articles = await listPublishedArticles(config, fetcher);
     const body = mergeBlogSitemap(baseXml, articles, redirected);
+    if (!body.includes('<loc>')) {
+      // The CMS explicitly excluded every candidate. Do not revive noindex
+      // entries through the outage fallback or publish an empty successful map.
+      logError('Blog sitemap has no indexable URLs');
+      return new Response(null, { status: 503, headers: { 'cache-control': 'no-store', 'retry-after': '60' } });
+    }
     return new Response(request.method === 'HEAD' ? null : body, { headers: { ...headers, 'content-type': 'application/xml; charset=utf-8', 'x-fotz-content': 'live-cms-sitemap' } });
   } catch (error) {
     logError('Live blog sitemap unavailable:', error instanceof Error ? error.message : 'unknown failure');

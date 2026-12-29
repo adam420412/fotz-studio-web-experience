@@ -710,16 +710,6 @@
       "statusCode": 301
     },
     {
-      "source": "/blog/wordpress-vs-strona-na-zamowienie",
-      "destination": "https://fotz.pl/strony-internetowe/kreator-stron-czy-agencja/",
-      "statusCode": 301
-    },
-    {
-      "source": "/blog/reklama-na-facebooku-poznan-4",
-      "destination": "https://fotz.pl/reklama-na-facebooku-poznan/",
-      "statusCode": 301
-    },
-    {
       "source": "/blog/seo-dla-sklepu-internetowego",
       "destination": "https://fotz.pl/pozycjonowanie-sklepow-internetowych-poznan/",
       "statusCode": 301
@@ -1577,7 +1567,7 @@
     },
     "api/blog-sitemap.js": {
       "maxDuration": 30,
-      "includeFiles": "{.ssr/public-cms.json,public/sitemap-blog.xml}"
+      "includeFiles": ".ssr/blog-sitemap.cjs"
     }
   },
   "rewrites": [

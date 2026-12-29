@@ -8,6 +8,7 @@ await build({
   outdir: '.ssr',
   outExtension: { '.js': '.cjs' },
   bundle: true,
+  loader: { '.xml': 'text' },
   platform: 'node',
   format: 'cjs',
   target: 'node22',

@@ -109,3 +109,34 @@ test('CMS content retains article structure while removing executable HTML',()=>
   assert.match(body,/<h2 id="start">Tytuł<\/h2>/);assert.match(body,/scope="col"/);
   assert.doesNotMatch(body,/script|onclick|javascript:|iframe|evil\(/);
 });
+
+test('bad rows do not hide later CMS pages or publish drafts and invalid URLs', async () => {
+  const page = Array(500).fill(null);
+  const last = [
+    { ...article, title: 10 }, { ...article, slug: '../test' }, { ...article, title: '  ' },
+    { ...article, slug: 'draft', is_published: false }, { ...article, meta_description: 42 },
+    { ...article, excerpt: [] }, article,
+  ];
+  const offsets = [];
+  const fetcher = async url => {
+    const offset = Number(url.searchParams.get('offset'));
+    offsets.push(offset);
+    return Response.json(offset === 0 ? page : last);
+  };
+  assert.deepEqual(await listPublishedArticles(config, fetcher), [article]);
+  assert.deepEqual(offsets, [0, 500]);
+});
+
+test('missing metadata uses the snapshot, but explicit noindex cannot be undone', async () => {
+  for (const rows of [[], [null], [{ ...article, is_published: false }]]) {
+    const options = { config, baseXml, fetcher: async () => Response.json(rows), logError() {} };
+    const result = await serveBlogSitemap(request(), options);
+    assert.equal(result.headers.get('x-fotz-content'), 'reviewed-snapshot');
+    assert.match(await result.text(), /starszy-poradnik/);
+    assert.equal((await serveBlogSitemap(request(), { ...options, baseXml: '<urlset></urlset>' })).status, 503);
+  }
+  const hidden = { ...article, slug: 'starszy-poradnik', title: 'Test', meta_description: '' };
+  const result = await serveBlogSitemap(request(), {config, baseXml, fetcher: async () => Response.json([hidden]), logError() {}});
+  assert.equal(result.status, 503);
+  assert.equal(await result.text(), '');
+});

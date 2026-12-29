@@ -25,28 +25,28 @@ const cities = [
 
 const faqItems = [
   {
-    question: "Czy WordPress jest dobry dla SEO?",
-    answer: "WordPress ma bardzo dobre możliwości SEO — obsługuje nice strony, meta tagi, sitemapę automatycznie. Jednak strona na zamówienie może być szybsza (lepsze Core Web Vitals), co wpływa na ranking. Do tego dostęp do kod źródłowego pozwala na pełną optymalizację bez ograniczeń pluginów."
+    question: "Czy WordPress nadaje się do pozycjonowania?",
+    answer: "Tak. Sprawdź, czy redaktor może zmieniać tytuły i opisy, czy roboty widzą treść oraz czy mapa witryny zawiera właściwe adresy. Przetestuj też stronę na telefonie po dodaniu zdjęć i formularzy.",
   },
   {
-    question: "Ile kosztuje WordPress vs strona na zamówienie?",
-    answer: "WordPress: 2000-8000 zł za implementację plus koszty hostingu i pluginów (50-300 zł/miesiąc). Strona na zamówienie: 8000-50000+ zł (w zależności od złożoności) plus hosting (50-200 zł/miesiąc). Rozliczenie: WordPress to szybsza, tańsza inwestycja, ale droższe w utrzymaniu i rozwijaniu. Strona na zamówienie to większy wydatek na start, ale większa flexibilność potem."
+    question: "Czy mogę mieć własny projekt graficzny na WordPressie?",
+    answer: "Tak. Grafik może zaprojektować widoki, a programista wdrożyć je jako motyw i bloki do edycji. Poproś o demonstrację dodawania nowej realizacji bez pomocy programisty.",
   },
   {
-    question: "Kiedy wybrać WordPress?",
-    answer: "WordPress sprawdzi się, gdy chciałbyś: tę stronę szybko uruchomić (2-4 tygodnie), budżet poniżej 8000 zł, potrzebujesz bloga lub częstych aktualizacji, chciałbyś zmieniać treść sam, potrzebujesz WooCommerce do e-commerce i nie masz specjalnych wymagań funkcjonalnych."
+    question: "Kiedy warto zamówić osobną aplikację?",
+    answer: "Rozważ ją, gdy kilku użytkowników pracuje nad jednym zamówieniem, widzi różne ceny i musi przejść przez etapy akceptacji. Poproś wykonawcę o pokazanie całego procesu na przykładowym zamówieniu.",
   },
   {
-    question: "Kiedy strona na zamówienie jest lepsza?",
-    answer: "Strona na zamówienie to lepszy wybór, gdy: potrzebujesz unikalnej funkcjonalności (własny CMS, skomplikowana integracja), chcesz maksymalnej wydajności i SEO, planujesz skalować biznes z czasem, potrzebujesz specjalnych integracji (API, payment gateway, system rezerwacji), bezpieczeństwo i prywatność danych są kluczowe."
+    question: "Czy można połączyć WordPress z własnym kodem?",
+    answer: "Tak. Opisy produktów i poradniki mogą zostać w WordPressie, a osobny moduł może obliczać wycenę i przekazywać ją do CRM. Ustal, kto odpowiada za wymianę danych po aktualizacjach.",
   },
   {
-    question: "Czy można przenieść stronę z WordPress na własne rozwiązanie?",
-    answer: "Tak, można przeprowadzić migrację danych z WordPress na dedykowaną stronę. Fotz Studio przygotuje nową strukturę, przesunie treści, ustawi przekierowania 301 dla SEO i upewni się, że ranking nie ulegnie spadkowi. Migracja to dodatkowy koszt, ale zdecydowanie możliwa."
+    question: "Jak przenieść stronę bez utraty dotychczasowych odnośników?",
+    answer: "Zapisz stare adresy, zachowaj je tam, gdzie to możliwe, i dopasuj przekierowania 301 do nowych odpowiedników. Po uruchomieniu sprawdź najczęściej odwiedzane strony, formularze i raport indeksowania w Search Console.",
   },
   {
-    question: "Jak długo trwa stworzenie strony?",
-    answer: "WordPress: 2-4 tygodnie (wdrożenie + konfiguracja pluginów). Strona na zamówienie: 6-16 tygodni w zależności od złożoności. Większość tego czasu to zbieranie wymagań, design, testowanie i integracje. Oba warianty wymagają Twojego zaangażowania (dostarczenie contentu, logów, decyzji projektowych)."
+    question: "Co wpływa na termin wdrożenia?",
+    answer: "Poproś o harmonogram z datą dostarczenia treści, prezentacji prototypu, testów integracji i odbioru. Przy migracji sklepu dolicz próbne przeniesienie katalogu i sprawdzenie zamówień.",
   },
 ];
 
@@ -78,7 +78,7 @@ const BlogWordPressVsCustom = () => {
               }
             },
             "datePublished": "2026-04-11",
-            "dateModified": "2026-04-11"
+            "dateModified": "2026-12-29"
           },
           {
             "@context": "https://schema.org",
@@ -87,60 +87,6 @@ const BlogWordPressVsCustom = () => {
               { "@type": "ListItem", "position": 1, "name": "Strona główna", "item": "https://www.fotz-studio.pl" },
               { "@type": "ListItem", "position": 2, "name": "Blog", "item": "https://www.fotz-studio.pl/blog" },
               { "@type": "ListItem", "position": 3, "name": "WordPress vs strona na zamówienie" }
-            ]
-          },
-          {
-            "@context": "https://schema.org",
-            "@type": "FAQPage",
-            "mainEntity": [
-              {
-                "@type": "Question",
-                "name": "Czy WordPress jest dobry dla SEO?",
-                "acceptedAnswer": {
-                  "@type": "Answer",
-                  "text": "WordPress ma bardzo dobre możliwości SEO — obsługuje nice strony, meta tagi, sitemapę automatycznie. Jednak strona na zamówienie może być szybsza (lepsze Core Web Vitals), co wpływa na ranking. Do tego dostęp do kod źródłowego pozwala na pełną optymalizację bez ograniczeń pluginów."
-                }
-              },
-              {
-                "@type": "Question",
-                "name": "Ile kosztuje WordPress vs strona na zamówienie?",
-                "acceptedAnswer": {
-                  "@type": "Answer",
-                  "text": "WordPress: 2000-8000 zł za implementację plus koszty hostingu i pluginów (50-300 zł/miesiąc). Strona na zamówienie: 8000-50000+ zł (w zależności od złożoności) plus hosting (50-200 zł/miesiąc)."
-                }
-              },
-              {
-                "@type": "Question",
-                "name": "Kiedy wybrać WordPress?",
-                "acceptedAnswer": {
-                  "@type": "Answer",
-                  "text": "WordPress sprawdzi się, gdy chciałbyś stronę szybko uruchomić (2-4 tygodnie), budżet poniżej 8000 zł, potrzebujesz bloga lub częstych aktualizacji, chciałbyś zmieniać treść sam, potrzebujesz WooCommerce do e-commerce."
-                }
-              },
-              {
-                "@type": "Question",
-                "name": "Kiedy strona na zamówienie jest lepsza?",
-                "acceptedAnswer": {
-                  "@type": "Answer",
-                  "text": "Strona na zamówienie to lepszy wybór, gdy potrzebujesz unikalnej funkcjonalności, maksymalnej wydajności i SEO, chcesz skalować biznes z czasem, potrzebujesz specjalnych integracji, bezpieczeństwo i prywatność danych są kluczowe."
-                }
-              },
-              {
-                "@type": "Question",
-                "name": "Czy można przenieść stronę z WordPress na własne rozwiązanie?",
-                "acceptedAnswer": {
-                  "@type": "Answer",
-                  "text": "Tak, można przeprowadzić migrację danych z WordPress na dedykowaną stronę. Fotz Studio przygotuje nową strukturę, przesunie treści, ustawi przekierowania 301 dla SEO."
-                }
-              },
-              {
-                "@type": "Question",
-                "name": "Jak długo trwa stworzenie strony?",
-                "acceptedAnswer": {
-                  "@type": "Answer",
-                  "text": "WordPress: 2-4 tygodnie. Strona na zamówienie: 6-16 tygodni w zależności od złożoności. Oba warianty wymagają zaangażowania — dostarczenia contentu, logów, decyzji projektowych."
-                }
-              }
             ]
           }
         ]}
@@ -194,7 +140,7 @@ const BlogWordPressVsCustom = () => {
                   </span>
                   <span className="flex items-center gap-2">
                     <Clock className="w-4 h-4" />
-                    12 min czytania
+                    4 min czytania
                   </span>
                 </div>
 
@@ -215,125 +161,80 @@ const BlogWordPressVsCustom = () => {
                 className="prose prose-lg prose-invert max-w-none"
               >
                 <p className="lead text-xl text-muted-foreground mb-8">
-                  Chcesz stworzyć stronę internetową dla swojej firmy, ale nie wiesz, czy wybrać WordPress czy stronę na zamówienie? To jedno z najczęstszych pytań, które stawiają sobie przedsiębiorcy w 2026 roku. Odpowiedź nie jest oczywista — każde rozwiązanie ma swoje zalety i wady. W tym artykule porównamy oba warianty pod względem kosztów, wydajności, SEO i czasu wdrożenia, aby Ty mógł podjąć świadomą decyzję.
+                  Stronę na zamówienie można zbudować także na WordPressie. Przy wyborze technologii zacznij od jednego zadania, które klient ma wykonać w serwisie. Zobacz, jak zmienia się wycena w zależności od tego, czy wysyła zapytanie, czy sam konfiguruje produkt i oblicza cenę.
                 </p>
 
                 <h2 className="text-2xl md:text-3xl font-heading font-bold mt-12 mb-6">
-                  Co to jest WordPress i kiedy warto go wybrać?
+                  Kiedy wystarczy WordPress?
                 </h2>
-
                 <p className="text-muted-foreground mb-6">
-                  WordPress to popularna platforma do tworzenia stron internetowych i blogów. Daje wiele zalet: łatwa w użyciu dla osób bez wiedzy technicznej, rozbudowana biblioteka pluginów i szablonów (themes), możliwość samodzielnego zarządzania treścią, wsparcie społeczności liczące miliony użytkowników na całym świecie.
+                  Producent bram pokazuje modele, zdjęcia montaży oraz formularz wyceny. Handlowiec oddzwania, ustala wymiary i przygotowuje ofertę. W takim projekcie zespół może w WordPressie sam dodawać realizacje, podmieniać zdjęcia i aktualizować opisy.
                 </p>
-
                 <p className="text-muted-foreground mb-6">
-                  Wybierz WordPress, gdy: potrzebujesz szybko uruchomić stronę bez dużych inwestycji, planujesz zarządzać stronę samodzielnie (dodawać posty, artykuły), chcesz stronę wizytówkę lub bloga, budżet nie pozwala na stronę na zamówienie, potrzebujesz e-commerce (WooCommerce), planujesz pracować z kilkoma templowymi rozwiązaniami.
+                  Przed odbiorem poproś osobę z działu sprzedaży o dodanie modelu i wysłanie testowego zapytania. Sprawdźcie, czy w wiadomości widać wybrany model i skąd przyszedł klient. Ustalcie też, kto będzie aktualizować wtyczki oraz sprawdzać działanie formularza.
                 </p>
-
-                <p className="text-muted-foreground mb-6">
-                  Ograniczenia WordPress-a, o których warto wiedzieć: Szybkość — WordPress bez optymalizacji bywa wolniejszy niż strona na zamówienie (zagraża to SEO, bo Google preferuje szybkie strony). Bezpieczeństwo — jest dużym celem dla hakerów, wymaga regularnych aktualizacji pluginów. Wydajność — dodawanie nowych pluginów zwiększa zużycie zasobów. Elastyczność — trudniej jest zrobić coś niestandardowego bez znajomości PHP. Koszty — hostingu, pluginów premium, SEO i aktualizacji mogą się sumować. Więcej informacji o kosztach WordPress-a znajdziesz w artykule <Link to="/blog/ile-kosztuje-strona-internetowa" className="text-primary hover:underline">ile kosztuje strona internetowa</Link>.
-                </p>
-
                 <h2 className="text-2xl md:text-3xl font-heading font-bold mt-12 mb-6">
-                  Strona na zamówienie — kiedy to jedyna słuszna decyzja?
+                  Kiedy przydaje się dedykowany kod?
                 </h2>
-
                 <p className="text-muted-foreground mb-6">
-                  Strona na zamówienie to projekt tworzony od zera, dostosowany do Twoich potrzeb. Prawie zawsze budujemy je w React lub Next.js (zamiast PHP/WordPress), czasem z dedykowanym CMS-em. Oznacza to pełną kontrolę nad technologią, skalowaniem i funkcjonalnością.
+                  Ten sam producent chce teraz pokazać cenę od razu. Napęd zależy od ciężaru bramy, część kolorów wydłuża termin, a rabat zależy od umowy z dealerem. Najpierw rozpisz reguły i wyjątki na kilku prawdziwych zamówieniach. Sprawdź, które z nich obsłuży gotowy moduł.
                 </p>
-
                 <p className="text-muted-foreground mb-6">
-                  Wybierz stronę na zamówienie, gdy: potrzebujesz unikalnej funkcjonalności, którą WordPress nie oferuje (rezerwacje, własny system, integracje API), chcesz maksymalną wydajność (Core Web Vitals, szybkie ładowanie), potrzebujesz e-commerce z zaawansowaną logiką (personalizacja, dynamiczne ceny), planujesz znaczną skalę i wzrost — strona musi się do tego dostosować, bezpieczeństwo jest krytyczne (np. przetwarzanie danych klientów), chcesz niezależności od pluginów i aktualizacji zewnętrznych, masz konkretny stack techniczny (React, Node.js itd.), potrzebny Ci własny CMS z precyzyjną kontrolą uprawnień użytkowników.
+                  Jeśli potrzebujesz własnego konfiguratora, możesz zostawić katalog w WordPressie. Porównaj koszt takiego połączenia z budową osobnej aplikacji. W obu ofertach uwzględnij testy po zmianie cennika oraz sposób obsługi zapytań podczas przerwy w działaniu systemu sprzedaży.
                 </p>
-
-                <p className="text-muted-foreground mb-6">
-                  Zalety strony na zamówienie: Wydajność — możemy optymalizować każdy aspekt kodu. SEO — pełna kontrola nad strukturą, meta tagami, schematem. Bezpieczeństwo — brak publicznych pluginów, mamy kontrolę nad infrastrukturą. Skalowaniem — dodawanie funkcji nie spowalnia strony. Unikalność — wygląd i funkcjonalność dostosowana do Twojej marki. Wady: Wyższa cena na początek. Dłuższy czas implementacji. Musisz wybrać zaufanego wykonawcę — od niego zależy jakość.
-                </p>
-
                 <h2 className="text-2xl md:text-3xl font-heading font-bold mt-12 mb-6">
-                  WordPress vs strona na zamówienie — porównanie kluczowych aspektów
+                  Co porównać w ofertach wykonawców?
                 </h2>
-
                 <div className="overflow-x-auto mb-8">
                   <table className="w-full border-collapse">
                     <thead>
                       <tr className="border-b border-border">
                         <th className="text-left py-4 px-4 font-semibold">Aspekt</th>
                         <th className="text-left py-4 px-4 font-semibold">WordPress</th>
-                        <th className="text-left py-4 px-4 font-semibold">Strona na zamówienie</th>
+                        <th className="text-left py-4 px-4 font-semibold">Dedykowana aplikacja</th>
                       </tr>
                     </thead>
                     <tbody>
                       <tr className="border-b border-border/50">
-                        <td className="py-4 px-4 text-muted-foreground font-semibold">Koszt początkowy</td>
-                        <td className="py-4 px-4 text-muted-foreground">2 000—8 000 zł</td>
-                        <td className="py-4 px-4 text-muted-foreground">8 000—50 000+ zł</td>
+                        <th scope="row" className="py-4 px-4 text-left font-semibold">Edycja</th>
+                        <td className="py-4 px-4 text-muted-foreground">Utworzenie i edycja modelu w panelu</td>
+                        <td className="py-4 px-4 text-muted-foreground">Panel dla wybranych ról lub integracja z CMS</td>
                       </tr>
                       <tr className="border-b border-border/50">
-                        <td className="py-4 px-4 text-muted-foreground font-semibold">Koszt miesięczny</td>
-                        <td className="py-4 px-4 text-muted-foreground">100—400 zł (host + pluginy)</td>
-                        <td className="py-4 px-4 text-muted-foreground">100—300 zł (głównie host)</td>
+                        <th scope="row" className="py-4 px-4 text-left font-semibold">Wycena produktu</th>
+                        <td className="py-4 px-4 text-muted-foreground">Formularz i kontakt z handlowcem</td>
+                        <td className="py-4 px-4 text-muted-foreground">Reguły cenowe, rabaty i testy wyjątków</td>
                       </tr>
                       <tr className="border-b border-border/50">
-                        <td className="py-4 px-4 text-muted-foreground font-semibold">Czas wdrożenia</td>
-                        <td className="py-4 px-4 text-muted-foreground">2—4 tygodnie</td>
-                        <td className="py-4 px-4 text-muted-foreground">6—16 tygodni</td>
+                        <th scope="row" className="py-4 px-4 text-left font-semibold">Termin</th>
+                        <td className="py-4 px-4 text-muted-foreground">Projekt, treść, konfiguracja i odbiór</td>
+                        <td className="py-4 px-4 text-muted-foreground">Dodatkowo prototyp oraz testy wymiany danych</td>
                       </tr>
                       <tr className="border-b border-border/50">
-                        <td className="py-4 px-4 text-muted-foreground font-semibold">Wydajność / SEO</td>
-                        <td className="py-4 px-4 text-muted-foreground">Dobra (z optymalizacją)</td>
-                        <td className="py-4 px-4 text-muted-foreground">Doskonała (wbudowana)</td>
+                        <th scope="row" className="py-4 px-4 text-left font-semibold">Utrzymanie</th>
+                        <td className="py-4 px-4 text-muted-foreground">Hosting, licencje, kopie i aktualizacje</td>
+                        <td className="py-4 px-4 text-muted-foreground">Infrastruktura, monitoring, aktualizacje i serwis</td>
                       </tr>
                       <tr className="border-b border-border/50">
-                        <td className="py-4 px-4 text-muted-foreground font-semibold">Łatwość obsługi</td>
-                        <td className="py-4 px-4 text-muted-foreground">Bardzo łatwe</td>
-                        <td className="py-4 px-4 text-muted-foreground">Zależy od CMS-u</td>
-                      </tr>
-                      <tr className="border-b border-border/50">
-                        <td className="py-4 px-4 text-muted-foreground font-semibold">Bezpieczeństwo</td>
-                        <td className="py-4 px-4 text-muted-foreground">Wymaga opieki</td>
-                        <td className="py-4 px-4 text-muted-foreground">Wyższa kontrola</td>
-                      </tr>
-                      <tr className="border-b border-border/50">
-                        <td className="py-4 px-4 text-muted-foreground font-semibold">Elastyczność</td>
-                        <td className="py-4 px-4 text-muted-foreground">Ograniczona pluginami</td>
-                        <td className="py-4 px-4 text-muted-foreground">Pełna kontrola</td>
-                      </tr>
-                      <tr className="border-b border-border/50">
-                        <td className="py-4 px-4 text-muted-foreground font-semibold">Skalowanie</td>
-                        <td className="py-4 px-4 text-muted-foreground">Do pewnego poziomu</td>
-                        <td className="py-4 px-4 text-muted-foreground">Bez ograniczeń</td>
+                        <th scope="row" className="py-4 px-4 text-left font-semibold">Zmiana wykonawcy</th>
+                        <td className="py-4 px-4 text-muted-foreground">Dostęp do panelu, plików i licencji</td>
+                        <td className="py-4 px-4 text-muted-foreground">Repozytorium, dokumentacja i instrukcja wdrożenia</td>
                       </tr>
                     </tbody>
                   </table>
                 </div>
 
                 <h2 className="text-2xl md:text-3xl font-heading font-bold mt-12 mb-6">
-                  Jak Fotz Studio podchodzi do tworzenia stron?
+                  Ile kosztuje strona przez trzy lata?
                 </h2>
-
                 <p className="text-muted-foreground mb-6">
-                  W Fotz Studio budujemy strony w React i Next.js (nowoczesny JavaScript), które są szybsze i bardziej skalowalne niż WordPress. Dla mniejszych projektów czasem implementujemy WordPress, ale zawsze z pełną optymalizacją SEO i wydajności. Decyzja o technologii zależy od: budżetu, czasu, wymagań funkcjonalnych, planu na przyszłość.
+                  Załóżmy, że obie oferty obejmują ten sam zakres. W pierwszej płacisz 4 000 zł za uruchomienie strony na WordPressie i 400 zł miesięcznie za utrzymanie. W drugiej dedykowane wdrożenie kosztuje 12 000 zł, a obsługa 300 zł miesięcznie. To przykładowe kwoty do obliczeń.
                 </p>
-
                 <p className="text-muted-foreground mb-6">
-                  Nasz proces: Konsultacja bezpłatna — ustalamy cele i budżet. Propozycja technologii — doradzamy najlepsze rozwiązanie. Wycena — transparentna, bez ukrytych kosztów. Design — kreatywna wizualizacja. Implementacja — kodowanie i integracje. Testing — sprawdzenie wszystkich funkcji. Wdrożenie — pubblicja i optymalizacja. Wsparcie — opieka techniczna po uruchomieniu. Każdy projekt jest unikatowy, a my dostosowujemy się do Twoich potrzeb. Więcej na <Link to="/uslugi/strony-internetowe" className="text-primary hover:underline">stronie usług tworzenia stron</Link>.
+                  Po 36 miesiącach wydasz odpowiednio <strong>18 400 zł</strong> i <strong>22 800 zł</strong>. Przy stałych kosztach różnica 8 000 zł na starcie wyrówna się po 80 miesiącach. Jeśli konfigurator oszczędza czas handlowca, sprawdź na kilku zamówieniach, ile minut zajmowała wycena przed zmianą i po niej.
                 </p>
-
-                <h2 className="text-2xl md:text-3xl font-heading font-bold mt-12 mb-6">
-                  Ile kosztuje WordPress vs strona na zamówienie?
-                </h2>
-
                 <p className="text-muted-foreground mb-6">
-                  <strong>WordPress:</strong> Implementacja (setup + plugins + theme) to zazwyczaj 2000—8000 zł. Host kosztuje 50—200 zł/miesiąc, pluginy premium 100—200 zł/miesiąc, konserwacja 200—500 zł/miesiąc. Razem: 300—900 zł/miesiąc + opłata za doradztwo.
-                </p>
-
-                <p className="text-muted-foreground mb-6">
-                  <strong>Strona na zamówienie:</strong> Inwestycja początkowa 8000—50000+ zł (zależy od kompleksowości). Host 100—300 zł/miesiąc. Konserwacja i wsparcie 200—500 zł/miesiąc. Razem: 300—800 zł/miesiąc. Większa cena na początek, ale zazwyczaj niższe koszty utrzymania.
-                </p>
-
-                <p className="text-muted-foreground mb-6">
-                  Przykład: Strona firmowa w WordPress kosztuje 4000 zł + 400 zł/miesiąc. W ciągu roku: 8800 zł. W ciągu 3 lat: 18400 zł. Strona na zamówienie kosztuje 12000 zł + 300 zł/miesiąc. W ciągu roku: 15600 zł. W ciągu 3 lat: 22800 zł. Różnica wyrównuje się po kilku latach, ale strona na zamówienie daje większą wartość biznesową (szybkość, SEO, skalowanie).
+                  Zobacz, <a href="https://fotz.pl/strony-internetowe/ile-kosztuje-strona-internetowa/" className="text-primary hover:underline">ile kosztuje strona internetowa</a>. W zapytaniu poproś o osobne kwoty za wdrożenie, opiekę i zmianę reguł wyceny po roku.
                 </p>
 
                 {/* FAQ Section */}
@@ -342,30 +243,12 @@ const BlogWordPressVsCustom = () => {
                 </h2>
 
                 <div className="space-y-6 mb-12">
-                  <div className="p-6 bg-card rounded-xl border border-border/50">
-                    <h3 className="text-lg font-semibold mb-2">Czy WordPress jest dobry dla SEO?</h3>
-                    <p className="text-muted-foreground">WordPress ma bardzo dobre możliwości SEO — obsługuje nice strony, meta tagi, sitemapę automatycznie. Jednak strona na zamówienie może być szybsza (lepsze Core Web Vitals), co wpływa na ranking. Do tego dostęp do kod źródłowego pozwala na pełną optymalizację bez ograniczeń pluginów.</p>
-                  </div>
-                  <div className="p-6 bg-card rounded-xl border border-border/50">
-                    <h3 className="text-lg font-semibold mb-2">Ile kosztuje WordPress vs strona na zamówienie?</h3>
-                    <p className="text-muted-foreground">WordPress: 2000—8000 zł za implementację plus koszty hostingu i pluginów (50—300 zł/miesiąc). Strona na zamówienie: 8000—50000+ zł (w zależności od złożoności) plus host (50—200 zł/miesiąc). Rozliczenie: WordPress to szybsza, tańsza inwestycja, ale droższe w utrzymaniu i rozwijaniu.</p>
-                  </div>
-                  <div className="p-6 bg-card rounded-xl border border-border/50">
-                    <h3 className="text-lg font-semibold mb-2">Kiedy wybrać WordPress?</h3>
-                    <p className="text-muted-foreground">WordPress sprawdzi się, gdy chciałbyś: stronę szybko uruchomić (2—4 tygodnie), budżet poniżej 8000 zł, potrzebujesz bloga lub częstych aktualizacji, chciałbyś zmieniać treść sam, potrzebujesz WooCommerce do e-commerce i nie masz specjalnych wymagań funkcjonalnych.</p>
-                  </div>
-                  <div className="p-6 bg-card rounded-xl border border-border/50">
-                    <h3 className="text-lg font-semibold mb-2">Kiedy strona na zamówienie jest lepsza?</h3>
-                    <p className="text-muted-foreground">Strona na zamówienie to lepszy wybór, gdy: potrzebujesz unikalnej funkcjonalności (własny CMS, skomplikowana integracja), chcesz maksymalnej wydajności i SEO, planujesz skalować biznes z czasem, potrzebujesz specjalnych integracji (API, payment gateway, system rezerwacji), bezpieczeństwo i prywatność danych są kluczowe.</p>
-                  </div>
-                  <div className="p-6 bg-card rounded-xl border border-border/50">
-                    <h3 className="text-lg font-semibold mb-2">Czy można przenieść stronę z WordPress na własne rozwiązanie?</h3>
-                    <p className="text-muted-foreground">Tak, można przeprowadzić migrację danych z WordPress na dedykowaną stronę. Fotz Studio przygotuje nową strukturę, przesunie treści, ustawi przekierowania 301 dla SEO i upewni się, że ranking nie ulegnie spadkowi. Migracja to dodatkowy koszt, ale zdecydowanie możliwa.</p>
-                  </div>
-                  <div className="p-6 bg-card rounded-xl border border-border/50">
-                    <h3 className="text-lg font-semibold mb-2">Jak długo trwa stworzenie strony?</h3>
-                    <p className="text-muted-foreground">WordPress: 2—4 tygodnie (wdrożenie + konfiguracja pluginów). Strona na zamówienie: 6—16 tygodni w zależności od złożoności. Większość tego czasu to zbieranie wymagań, design, testowanie i integracje. Oba warianty wymagają Twojego zaangażowania (dostarczenie contentu, logów, decyzji projektowych).</p>
-                  </div>
+                  {faqItems.map(({ question, answer }) => (
+                    <div className="p-6 bg-card rounded-xl border border-border/50" key={question}>
+                      <h3 className="text-lg font-semibold mb-2">{question}</h3>
+                      <p className="text-muted-foreground">{answer}</p>
+                    </div>
+                  ))}
                 </div>
               </motion.div>
 
@@ -383,7 +266,7 @@ const BlogWordPressVsCustom = () => {
                   </h2>
                 </div>
                 <p className="text-muted-foreground mb-6">
-                  Realizujemy projekty dla klientów z całego kraju. Sprawdź nasze usługi <Link to="/uslugi/strony-internetowe" className="text-primary hover:underline">tworzenia stron internetowych</Link> w Twoim mieście:
+                  Zobacz ofertę <Link to="/uslugi/strony-internetowe" className="text-primary hover:underline">tworzenia stron internetowych</Link> w Twoim mieście.
                 </p>
                 <div className="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 lg:grid-cols-6 gap-3">
                   {cities.map((city) => (
@@ -468,25 +351,6 @@ const BlogWordPressVsCustom = () => {
             <RelatedServices services={servicesByCategory.websites} />
           </div>
         </div>
-
-            {/* SEO Article Section */}
-            <div className="mt-12 pt-12 border-t border-border">
-              <h2 className="text-2xl md:text-3xl font-heading font-bold mb-4">WordPress vs strona na zamówienie — porównanie w 2026 roku</h2>
-              <p className="text-muted-foreground mb-6">WordPress pozostaje popularnym wyborem dla małych firm i blogów — szybka implementacja, niskie koszty, łatwa obsługa. Jednak technologia zmienia się szybko. W 2026 roku strony budowane w React czy Next.js oferują lepszą wydajność, bezpieczeństwo i skalowanie. Wybór zależy od Twoich celów: szybki start &gt; WordPress, długoterminowa wartość &gt; strona na zamówienie.</p>
-
-              <h2 className="text-2xl md:text-3xl font-heading font-bold mb-4">Tworzenie stron w Fotz Studio — WordPress i React</h2>
-              <p className="text-muted-foreground mb-6">Specjalizujemy się zarówno w WordPress-ie (gdy ma sens biznesowo), jak i w nowoczesnych rozwiązaniach (React, Next.js). Każdy projekt jest inny — oceniamy koszty, czas i funkcjonalność, aby wybrać najlepszą ścieżkę. Nasze strony zawsze są zoptymalizowane pod SEO, wydajność i bezpieczeństwo, niezależnie od wybranej technologii.</p>
-
-              <h2 className="text-2xl md:text-3xl font-heading font-bold mb-4">Bezpłatna wycena — WordPress czy strona na zamówienie?</h2>
-              <p className="text-muted-foreground">Nie znasz odpowiedzi? Dlatego robimy bezpłatne konsultacje. Opowiemy Ci o obu wariantach, pokażemy case studies, omówimy budżet i timeline. Po rozmowie będziesz mieć jasność, który kierunek wybrać. Kontakt przez formularz lub telefon — wycenę przygotujemy w 48 godzin od podania briefu.</p>
-            <div className="mt-8 pt-6 border-t border-border/40 flex flex-wrap gap-x-6 gap-y-2">
-              <Link to="/uslugi/strony-internetowe" className="text-primary hover:underline font-medium text-sm">→ Strony internetowe</Link>
-              <Link to="/cennik" className="text-primary hover:underline font-medium text-sm">→ Cennik</Link>
-              <Link to="/blog/ile-kosztuje-strona-internetowa" className="text-primary hover:underline font-medium text-sm">→ Ile kosztuje strona</Link>
-              <Link to="/konsultacja" className="text-primary hover:underline font-medium text-sm">→ Bezpłatna konsultacja</Link>
-            </div>
-            </div>
-
 
         {/* Related Articles */}
         <RelatedArticles currentArticleId="wordpress-vs-strona-na-zamowienie" />
