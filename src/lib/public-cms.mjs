@@ -36,9 +36,19 @@ export async function listPublishedArticles(config, fetcher = fetch) {
       select: 'slug,title,meta_description,excerpt,published_at,updated_at,is_published',
       is_published: 'eq.true', order: 'slug.asc', offset, limit: 500,
     }, fetcher);
-    if (rows.some(row => !validBlogSlug(row.slug) || !row.title?.trim() || row.is_published !== true)) throw new Error('Invalid published article metadata');
-    articles.push(...rows.filter(row => !excludedBlogSlugs.has(row.slug)));
-    if (rows.length < 500) return articles;
+    // A single malformed CMS row must not discard the other pages of results.
+    // Always advance by the raw page size, even if an entire page is unusable.
+    for (const row of rows) {
+      if (row?.is_published !== true || !validBlogSlug(row.slug) || excludedBlogSlugs.has(row.slug)) continue;
+      if (typeof row.title !== 'string' || !row.title.trim()) continue;
+      if (row.meta_description != null && typeof row.meta_description !== 'string') continue;
+      if (row.excerpt != null && typeof row.excerpt !== 'string') continue;
+      articles.push(row);
+    }
+    if (rows.length < 500) {
+      if (!articles.length) throw new Error('No usable public CMS metadata');
+      return articles;
+    }
   }
   throw new Error('Public CMS pagination limit reached');
 }

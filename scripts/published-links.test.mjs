@@ -89,3 +89,30 @@ test('direct fotz.pl moves take precedence over the apex-to-www host redirect', 
     assert.equal(publishedHref(links, path), path);
   }
 });
+
+test('links with extra attributes only rewrite the real destination', () => {
+  const html = `<a data-href="/kontakt" title='Zobacz href="/kontakt" >' HREF = "/kontakt?ref=wp#formularz">Kontakt</a>`;
+  const result = publishedAnchors(links, html);
+  assert.equal(result, html.replace('HREF = "/kontakt?', 'HREF = "https://fotz.pl/kontakt/?'));
+  assert.equal(publishedAnchors(links, result), result);
+  const other = '<a data-href="/kontakt">x</a><link href="/kontakt"><img src="/kontakt">';
+  assert.equal(publishedAnchors(links, other), other);
+});
+
+test('seven consolidated posts move directly and both independent comparisons remain discoverable', () => {
+  const map = read('public/sitemap-blog.xml');
+  const index = read('public/mapa-strony-v3.html');
+  for (const slug of ['wordpress-vs-strona-na-zamowienie', 'reklama-na-facebooku-poznan-4']) {
+    assert.equal(links['/blog/' + slug], undefined);
+    assert.ok(map.includes('/blog/' + slug + '</loc>'));
+    assert.ok(index.includes('href="/blog/' + slug + '"'));
+  }
+  for (const slug of ['agencja-social-media-poznan', 'czym-sa-kampanie-reklamowe-i-jak-skutecznie-je-prowadzic',
+    'koszt-produkcji-wideo', 'strona-www-cena-jak-obnizyc-koszty-i-zwiekszyc-zwrot', 'koszt-prowadzenia-strony-internetowej',
+    'seo-dla-sklepu-internetowego', 'seo-ecommerce-poradnik']) {
+    assert.ok(links['/blog/' + slug]?.startsWith('https://fotz.pl/'), slug);
+    assert.ok(!map.includes('/blog/' + slug + '</loc>'));
+    assert.ok(!index.includes('href="/blog/' + slug + '"'));
+  }
+  assert.equal(links['/realizacje/fps-poznan'], 'https://fotz.pl/project/strona-internetowa-dla-fps-fabryka-pojazdow-szynowych-poznan/');
+});

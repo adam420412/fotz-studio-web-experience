@@ -20,6 +20,13 @@ try {
   const mapResponse = await sitemap(new Request('https://www.fotz-studio.pl/sitemap-blog.xml'));
   assert.equal(mapResponse.status, 200);
   assert.ok((await mapResponse.text()).includes(`<loc>https://www.fotz-studio.pl/blog/${article.slug}</loc>`));
+  globalThis.fetch = async () => new Response(null, { status: 503 });
+  const snapshot = await sitemap(new Request('https://www.fotz-studio.pl/sitemap-blog.xml'));
+  assert.equal(snapshot.status, 200);
+  assert.equal(snapshot.headers.get('x-fotz-content'), 'reviewed-snapshot');
+  const xml = await snapshot.text();
+  assert.ok((xml.match(/<loc>/g) ?? []).length > 700);
+  assert.doesNotMatch(xml, /\/blog\/(?:test-babylove-article|koszt-produkcji-wideo)<\/loc>/);
 } finally {
   globalThis.fetch = originalFetch;
 }
