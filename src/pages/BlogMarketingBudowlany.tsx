@@ -1,6 +1,5 @@
 import { SEOHead } from "@/components/seo/SEOHead";
 import { Layout } from "@/components/layout/Layout";
-import { Link } from "react-router-dom";
 import { ArrowRight, Clock, Building2, Hammer, TrendingUp, Star, Users, MapPin, FileText } from "lucide-react";
 import {
   Accordion,
@@ -250,13 +249,13 @@ export default function BlogMarketingBudowlany() {
             <FadeInView>
               <div className="bg-blue-50 border border-blue-200 rounded-lg p-5 mb-6">
                 <Building2 className="w-5 h-5 text-blue-600 mb-2" />
-                <p className="text-blue-800 font-semibold mb-2">Potrzebujesz strony zoptymalizowanej pod marketing firmy budowlanej?</p>
+                <p className="text-blue-800 font-semibold mb-2">Co klient powinien wiedzieć przed telefonem do Twojej firmy?</p>
                 <p className="text-blue-700 text-sm mb-3">
-                  Tworzymy strony internetowe dla firm budowlanych: portfolio realizacji, formularz oferty, lokalny SEO, pagespeed, responsywnosc, trust signals. Od 2000 PLN.
+                  Pokaż zakres robót, miejscowości, do których dojeżdżasz, i podobne realizacje. W formularzu wyceny zapytaj o metraż oraz planowany termin prac.
                 </p>
-                <Link to="/uslugi/tworzenie-stron-internetowych" className="inline-flex items-center gap-2 text-blue-600 font-semibold hover:underline text-sm">
-                  Tworzenie stron — oferta <ArrowRight className="w-4 h-4" />
-                </Link>
+                <a href="https://fotz.pl/strony-internetowe/strona-internetowa-dla-firmy-budowlanej/" className="inline-flex items-center gap-2 text-blue-600 font-semibold hover:underline text-sm">
+                  Strony dla firm budowlanych i koszt wdrożenia <ArrowRight className="w-4 h-4" />
+                </a>
               </div>
             </FadeInView>
 
