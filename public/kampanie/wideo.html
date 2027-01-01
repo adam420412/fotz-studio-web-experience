@@ -40,7 +40,7 @@ const offer=form.dataset.offer;
 const tracked=()=>form.elements.consent_ads.checked;
 const src=(key,n=200)=>(params.get(key)||'').trim().slice(0,n);
 const campaign=src('utm_campaign');
-const matched=offer==='WWW_6000'?['fotz_2701_meta_www','fotz_2701_search_www'].includes(campaign):campaign==='fotz_2701_meta_video';
+const matched=offer==='WWW_2000'?['fotz_2701_meta_www','fotz_2701_search_www'].includes(campaign):campaign==='fotz_2701_meta_video';
 const addOns=[...document.querySelectorAll('[name=extra]')];
 const selected=()=>addOns.filter(i=>i.checked).map(i=>i.value);
 const label=document.getElementById('estimate');
