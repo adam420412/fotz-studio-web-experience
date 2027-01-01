@@ -1,118 +1,85 @@
-<!doctype html>
-<html lang="pl">
-<head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width,initial-scale=1">
-  <meta name="robots" content="noindex,follow">
-  <meta name="theme-color" content="#101012">
-  <title>Filmy i rolki dla firm — FOTZ Studio</title>
-  <meta name="description" content="Filmy reklamowe, rolki i relacje. Zobacz realizacje FOTZ Studio. Nagrywamy w Poznaniu i Wielkopolsce.">
-  <link rel="canonical" href="https://www.fotz-studio.pl/kampanie/wideo.html">
-  <link rel="stylesheet" href="style.css">
-</head>
-<body data-service="video">
-  <a href="#main" class="skip">Przejdź do treści</a>
-  <div class="preview-bar">
-    <a href="/" class="studio-home">FOTZ STUDIO <span class="preview-detail">/ Twój kolejny projekt</span></a>
-    <div class="switcher" aria-label="Wybierz ofertę">
-      <button data-service="www" aria-pressed="true">Strony WWW</button>
-      <button data-service="video" aria-pressed="false">Wideo</button>
-    </div>
-  </div>
-  <header class="header wrap">
-    <a href="#top" class="logo" aria-label="FOTZ Studio — początek strony"><img src="assets/logo-dark.png" alt="FOTZ Studio" width="1920" height="1356"></a>
-    <nav aria-label="Nawigacja strony"><a href="#realizacje">Realizacje</a><a href="#pakiet-start">Pakiet START</a></nav>
-    <a class="header-contact" href="#zapytanie">Porozmawiajmy <span aria-hidden="true">↗</span></a>
-  </header>
-  <main id="main">
-    <section class="hero wrap" id="top">
-      <div class="hero-copy">
-        <p class="eyebrow"><span class="line"></span><span id="region">Filmy i rolki / Poznań i Wielkopolska</span></p>
-        <h1 id="headline">3 rolki dla firmy.<br><em>1490 zł netto.</em></h1>
-        <p class="hero-intro" id="intro">Pokaż swoją pracę w krótkich materiałach. WIDEO START: pomysł, nagrania i montaż trzech pionowych rolek po 15–30 sekund.</p>
-        <div class="hero-actions">
-          <a class="button button-light" href="#zapytanie"><span id="hero-cta">Zapytaj o WIDEO START</span><span class="button-arrow" aria-hidden="true">↗</span></a>
-          <a class="text-link" href="#realizacje">Zobacz projekty <span aria-hidden="true">↓</span></a>
-        </div>
-        <div class="hero-foot"><span id="hero-foot">Do 90 minut nagrań. Jedna lokalizacja w Poznaniu.</span><span class="mono">FOTZ / 01</span></div>
-      </div>
-      <div class="hero-gallery">
-        <div class="gallery-heading mono"><span id="gallery-heading">Z naszego portfolio</span><span id="gallery-count">01 — 03</span></div>
-        <a class="hero-project" id="hero-project" href="#realizacje" aria-label="Zobacz realizację Enea Stadion">
-          <img id="hero-image" src="assets/enea-film.jpg" alt="Kadr z materiału filmowego Enea Stadion" width="1920" height="1093" fetchpriority="high">
-          <span class="project-open" aria-hidden="true">↗</span>
-        </a>
-        <div class="hero-project-caption"><span id="hero-project-name">Enea Stadion</span><span class="mono" id="hero-project-type">Wideo / wydarzenia</span></div>
-        <div class="project-picker" id="project-picker" aria-label="Wybierz projekt"></div>
-      </div>
-    </section>
-    <div class="service-line wrap"><span id="service-line">Tworzymy dla firm, które mają coś do pokazania.</span><div id="service-tags"><span>Strony firmowe</span><span>E-commerce</span><span>Przebudowy</span></div></div>
+<!doctype html><html lang="pl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="robots" content="noindex,follow"><meta name="referrer" content="no-referrer"><title>7 filmów produktowych od 4 990 zł netto | FOTZ Studio</title><style>*{box-sizing:border-box}body{margin:0;background:#101419;color:#f6f7f5;font:16px/1.48 'Segoe UI',Arial,sans-serif}a{color:inherit}button,input,textarea,select{font:inherit}button{cursor:pointer}button:disabled{opacity:.55}.wrap{width:min(90%,1320px);margin:auto}nav{background:#e8e9eb;color:#172125;display:flex;align-items:center;gap:8px;flex-wrap:wrap;padding:10px 5%;font-size:13px;font-weight:600}nav button{background:white;border:0;border-radius:22px;padding:8px 14px}nav button[aria-pressed=true]{background:#141719;color:white}.top,.strip,.opt,.check{display:flex;align-items:center;gap:14px}.top{justify-content:space-between;border-bottom:1px solid #ffffff30;padding:23px 0}.word{font:1000 32px Arial;letter-spacing:-2px;text-decoration:none}.word span,.tag,.strip span{color:var(--accent)}.top>span,.tag,figcaption{font-size:12px;font-weight:700;letter-spacing:1.55px;text-transform:uppercase}.min{font-size:14px;text-underline-offset:5px}.hero,.cols{display:grid;grid-template-columns:1fr 1fr;gap:5%;align-items:center;padding:clamp(42px,6vw,104px) 0}.hero h1,h2{font-weight:650;letter-spacing:-.05em;line-height:1.04;margin:22px 0}.hero h1{font-size:clamp(40px,4.35vw,76px)}h2{font-size:clamp(32px,3vw,50px)}p{max-width:53ch;color:#bec6ca}.hero p{font-size:clamp(17px,1.3vw,22px);margin-bottom:28px}.action{font-weight:700;font-size:16px;background:var(--accent);color:#0e1518;display:inline-block;padding:16px 27px;border:none;border-radius:40px;text-decoration:none;transition:transform .18s}.action:hover{transform:translateY(-2px)}.price{margin-top:15px;font-size:15px}figure{margin:0;min-width:0}img{width:100%;display:block;object-fit:contain;aspect-ratio:16/10;background:#eceeee;border-radius:16px}figcaption{padding:14px 0 0;color:#aab1b6}.strip{padding:25px 0;border-block:1px solid #ffffff30;justify-content:space-between;font-size:18px}.strip span{font-size:13px;margin-right:8px}.work{padding:65px 0 86px}.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;margin-top:32px}.cards a{text-decoration:none}.cards b{display:block;margin-top:13px}.cards a:hover{text-decoration:underline}.brief{background:#1b2228}.cols{align-items:start;gap:9%}.opt{padding:18px 0;border-bottom:1px solid #ffffff33;font-size:17px}.opt small,.opt input[type=number]{margin-left:auto}.opt input[type=number]{width:100px}.brief p,.check{font-size:14px}output{color:var(--accent);display:block;font-size:clamp(28px,2.7vw,40px);margin-top:25px;font-weight:bold;letter-spacing:-1px}.pair{display:grid;grid-template-columns:1fr 1fr;gap:16px}label{display:block;font-size:14px;min-width:0}input,select,textarea{background:#101419;color:#fff;border:1px solid #4e5e67;border-radius:9px;display:block;padding:11px;width:100%;margin:6px 0 15px;accent-color:var(--accent)}input[type=checkbox]{width:19px;height:19px;flex:none;margin:0}.check{margin:15px 0 20px;align-items:flex-start}.fax{position:absolute;left:-10000px;width:8px}.info{margin-top:15px}.info:not(:empty){border-left:3px solid var(--accent);padding:10px}form h2{margin-top:0}*:focus-visible{outline:3px solid var(--accent,#836dff);outline-offset:3px}@media(max-width:780px){.hero,.cols,.cards,.pair{grid-template-columns:1fr;gap:28px}.pair{gap:0}.top>span{display:none}.hero h1{font-size:clamp(34px,8.7vw,54px)}.strip{flex-direction:column;align-items:flex-start;font-size:16px}.work{padding:42px 0}.top{padding:16px 0}.opt{font-size:15px}.cols{gap:36px}figcaption{font-size:10px}.cards img{aspect-ratio:16/9}nav{gap:5px}nav button{font-size:12px;padding:6px 10px}}
 
-    <section class="start-offer wrap" aria-labelledby="start-heading" id="pakiet-start">
-      <div><p class="eyebrow">Pakiet WIDEO START</p><h2 id="start-heading">3 rolki z nagraniem — 1490 zł netto</h2><p>3 pionowe materiały po 15–30 sekund dla Twojej firmy.</p></div>
-      <div class="start-details"><p class="start-scope">Do 90 minut nagrań · 1 lokalizacja w Poznaniu · plan i montaż · proste napisy · muzyka · 1 runda poprawek</p><p class="start-extras">Bez osobnej sesji zdjęciowej, drona, aktora, studia i prowadzenia profilu. Dojazd poza Poznań — osobno.</p><a class="button button-light" href="#zapytanie">Zapytaj o pakiet <span class="button-arrow" aria-hidden="true">↗</span></a></div>
-    </section>
-
-    <section class="work wrap" id="realizacje">
-      <div class="section-heading">
-        <div><p class="eyebrow">01 / Wybrane realizacje</p><h2 id="work-heading">Tak wygląda<br><span>nasza praca.</span></h2></div>
-        <p id="work-intro">Różne branże, różne potrzeby.<br>Każdy projekt z własnym charakterem.</p>
-      </div>
-      <div class="work-grid" id="work-grid"></div>
-      <aside class="education-case" aria-labelledby="education-case-heading">
-        <div>
-          <p class="eyebrow">Z naszego portfolio / Edukacja</p>
-          <h3 id="education-case-heading">Jak pokazaliśmy ofertę Dawid EDU?</h3>
-          <p>Kreacje reklamowe, kampania Meta Ads i ścieżka kontaktu. Zobacz materiały oraz wyniki kampanii dla marki edukacyjnej.</p>
-        </div>
-        <a class="button button-light" href="https://www.fotz-studio.pl/realizacje/dawid-edu" target="_blank" rel="noopener">Zobacz realizację Dawid EDU <span class="button-arrow" aria-hidden="true">↗</span></a>
-      </aside>
-      <a class="all-projects" href="https://www.fotz-studio.pl/realizacje" target="_blank" rel="noopener">Poznaj pozostałe realizacje FOTZ <span aria-hidden="true">↗</span></a>
-    </section>
-
-    <section class="approach" id="wspolpraca">
-      <div class="wrap">
-        <div class="approach-top">
-          <p class="eyebrow">02 / Współpraca</p>
-          <h2 id="approach-heading">Od pierwszej rozmowy<br><span>do gotowej strony.</span></h2>
-          <p id="approach-intro">Nie potrzebujesz gotowego briefu. Zaczniemy od rozmowy o Twojej ofercie, klientach i tym, co strona ma dla Ciebie robić.</p>
-        </div>
-        <div class="steps" id="steps"></div>
-        <div class="scope-line"><span class="mono">Ustalamy przed startem</span><p id="scope">Zakres projektu <span>·</span> Materiały <span>·</span> Termin <span>·</span> Cena</p><a href="#zapytanie" aria-label="Przejdź do zapytania o projekt">↗</a></div>
-      </div>
-    </section>
-
-    <section class="contact wrap" id="zapytanie">
-      <div class="contact-copy">
-        <p class="eyebrow">03 / Twój projekt</p>
-        <h2 id="contact-heading">Zróbmy<br><em>dobrą stronę.</em></h2>
-        <p id="contact-intro">Nowa strona czy zmiana obecnej? Opowiedz nam o firmie. Wrócimy do Ciebie z pytaniami i ustalimy kolejny krok.</p>
-        <div class="direct-contact"><span class="mono">Wolisz porozmawiać?</span><a href="tel:+48790814814">+48 790 814 814 <span>↗</span></a><a class="email" href="mailto:adam@fotz.pl">adam@fotz.pl</a></div>
-      </div>
-      <form id="lead-form" method="post"><div class="honeypot" aria-hidden="true"><label>Nie wypełniaj tego pola<input name="website_check" tabindex="-1" autocomplete="off"></label></div>
-        <fieldset><legend>Czego potrzebujesz?</legend><div class="choice-group" id="need-options"></div></fieldset>
-        <div class="fields">
-          <label>Imię *<input name="name" minlength="2" maxlength="100" autocomplete="given-name" placeholder="Jak masz na imię?" required></label>
-          <label>Firma lub strona *<input name="company" minlength="2" maxlength="200" autocomplete="organization" placeholder="Nazwa firmy / adres www" required></label>
-          <label>E-mail *<input name="email" maxlength="254" type="email" autocomplete="email" placeholder="twoj@firma.pl" required></label>
-          <label>Telefon <span class="optional">(opcjonalnie)</span><input name="phone" maxlength="30" type="tel" autocomplete="tel" placeholder="+48"></label>
-        </div>
-        <label class="full-field">Kiedy planujesz realizację?<select name="timing"><option value="">Wybierz termin</option>W ciągu 30 dni</option>W ciągu 1–3 miesięcy</option>Termin do ustalenia</option></select></label>
-        <label class="full-field">Budżet na produkcję <span class="optional">(opcjonalnie)</span><select name="budget" aria-describedby="budget-help"><option value="">Wybierz przedział</option><option>WIDEO START — 1490 zł netto</option><option>Poniżej 2500 zł netto</option><option>2500–5000 zł netto</option><option>Powyżej 5000 zł netto</option><option>Chcę dobrać zakres i wycenić</option></select><span class="field-help" id="budget-help">Bez kosztów emisji reklam. Dopasujemy propozycję do Twojego zakresu i możliwości.</span></label>
-        <label class="full-field"><span id="message-label">Kilka słów o projekcie *</span><textarea name="message" minlength="5" maxlength="4000" id="message" required placeholder="Czym zajmuje się firma? Czego potrzebujesz?"></textarea></label>
-        <div class="form-bottom"><p>Wysyłając zapytanie, prosisz FOTZ Studio o kontakt w sprawie projektu. <a href="/polityka-prywatnosci" target="_blank" rel="noopener">Polityka prywatności</a>.</p><button class="button button-light" type="submit" disabled>Zapytaj o współpracę <span class="button-arrow" aria-hidden="true">↗</span></button></div>
-        <p class="form-result" id="form-result" tabindex="-1" role="status" hidden></p>
-      </form>
-    </section>
-    <section class="faq wrap"><p class="eyebrow">Dobrze wiedzieć</p><div id="faq"></div></section>
-  </main>
-  <footer class="footer wrap"><a href="#top" class="logo" aria-label="FOTZ Studio — wróć na górę"><img src="assets/logo-dark.png" alt="FOTZ Studio" width="1920" height="1356" loading="lazy"></a><span>Poznań. Projekty dla firm w całej Polsce.</span><a href="https://www.fotz-studio.pl/" target="_blank" rel="noopener">fotz-studio.pl ↗</a><button type="button" class="cookies-settings" id="cookies-settings">Ustawienia cookies</button><span class="copyright">© FOTZ STUDIO 2026</span></footer>
-  <dialog id="film-dialog" aria-label="Film z portfolio FOTZ"><button type="button" id="close-film" aria-label="Zamknij film">Zamknij ×</button><video id="film-player" controls playsinline preload="none"></video><p id="film-title"></p></dialog>
-  <section class="consent-banner" id="consent-banner" role="region" aria-label="Ustawienia prywatności" hidden>
-    <div><strong>Twój wybór prywatności</strong><p>Za Twoją zgodą Meta i OpenAI otrzymają informacje potrzebne do pomiaru reklam. OpenAI otrzyma identyfikator kliknięcia/przeglądarki i informację o potwierdzonym zapisie formularza. Jeśli w Menedżerze reklam jest włączone automatyczne dopasowanie, może też przetworzyć skróty kryptograficzne wybranych danych kontaktowych. Formularz działa bez tej zgody. <a href="/polityka-prywatnosci">Polityka prywatności</a>.</p></div>
-    <div class="consent-actions"><button type="button" id="cookies-reject">Bez pomiaru reklam</button><button type="button" id="cookies-accept">Zgadzam się na pomiar</button></div>
-  </section>
-  <script src="app.js"></script>
-  <script type="module" src="lead.js"></script>
-</body>
-</html>
+body{background:#101112;color:#fafafa;font-family:'Helvetica Neue',Arial,sans-serif}
+.wrap{max-width:1220px}.top{padding:18px 0}.top span,.tag,figcaption,.strip span{letter-spacing:1.2px}.top .word span{letter-spacing:-2px}
+.top .min{font-weight:bold;text-decoration:none}.tag{display:flex;gap:10px;align-items:center}.tag:before{content:'';border-radius:100%;width:7px;height:7px;background:currentColor}
+.hero{padding:clamp(34px,4.2vw,78px) 0;grid-template-columns:1fr 1.1fr;gap:4%}.hero h1{font-size:clamp(43px,4.65vw,73px);letter-spacing:-.06em;line-height:1.01}
+.hero p{font-size:clamp(17px,1.3vw,20px);line-height:1.5;max-width:46ch;margin-top:12px}
+.price{font-size:19px;margin:12px 0 0;font-weight:600;color:var(--accent)}
+.action{padding:15px 25px}.hero .min{display:inline-block;margin:12px 0 0 17px}
+figure{position:relative}figure img:not(.inset){object-position:50% 12%}figure img{aspect-ratio:1.4;object-fit:cover;background:#202020}figure .inset{position:absolute;right:4%;bottom:16%;width:30%;border:3px solid white;box-shadow:0 12px 40px #0005;border-radius:8px;transform:rotate(5deg);aspect-ratio:1.4}
+.cards img{object-fit:cover;background:#202020}.cards b{font-size:19px}.cards p{margin:5px 0 0;font-size:16px}
+.work{padding:55px 0 65px}.strip{font-size:16px}.brief{background:#1b1d1e}.cols{grid-template-columns:0.9fr 1.1fr;align-items:start;padding:60px 0}
+input,select,textarea{font-size:16px;background:#111;min-height:46px;color:white}input[type=checkbox]{min-height:18px}.opt{padding:15px 0;border-bottom:1px solid #ffffff30;cursor:pointer}
+.check{font-size:14px}.fax{display:none}form p{font-size:14px}form{scroll-margin:20px;min-width:0}form .action{width:100%}#estimate{font-size:15px;color:var(--accent);line-height:1.45;margin:22px 0}
+footer{padding:25px 0 42px;display:flex;justify-content:space-between;font-size:14px;gap:12px;flex-wrap:wrap}
+@media(max-width:850px){.hero,.cols{grid-template-columns:1fr;gap:30px}.hero .min{font-size:14px}.strip{gap:10px;align-items:start;flex-direction:column}.hero h1{font-size:clamp(38px,9vw,58px)}.hero p{margin:12px 0 20px}.hero .action{font-size:15px;padding:14px 18px}.price{font-size:17px}.cols,.work{padding:38px 0}.top .word{font-size:28px}.hero img{aspect-ratio:1.68}.top .min{font-size:14px}.cards{grid-template-columns:1fr}.cards img{aspect-ratio:1.85}}
+@media(max-width:380px){.hero .min{margin-left:8px}.hero .action{padding:13px 15px}}
+</style></head>
+<body><main style="--accent:#ffae79">
+<div class="top wrap"><a class="word" href="https://fotz.pl/">FOTZ<span>.</span></a><span>Studio kreatywne &nbsp; / &nbsp; Poznań</span><a class="min" href="tel:+48790814814">+48 790 814 814 ↗</a></div>
+<section class="hero wrap"><div><div class="tag">Produkcja wideo  /  Poznań</div><h1>Jeden produkt.<br>Siedem filmów.</h1><div class="price">7 filmów od 4 990 zł netto</div><p>O co kupujący pytają przed zamówieniem? Pokażmy w krótkich filmach, jak działa Twój produkt, co ma w środku i czym różnią się warianty.</p><a class="action" href="#wycena">Wyceń 7 filmów ↓</a><a class="min" href="#prace">Zobacz realizacje</a></div><figure><img src="media27/cupra-film-1280.webp" fetchpriority="high" alt="CUPRA  /  Enea Stadion"><img src="media27/obiekt.webp" class="inset" alt=""><figcaption>CUPRA  /  Enea Stadion</figcaption></figure></section>
+<div class="strip wrap"><div><span>01</span> 7 scenariuszy</div><div><span>02</span> Nagrania i montaż</div><div><span>03</span> Pionowe filmy z napisami</div></div>
+<section class="work wrap" id="prace"><div class="tag">Portfolio FOTZ</div><h2>Z planu zdjęciowego</h2><div class="cards"><a href="https://fotz.pl/film-i-fotografia-dla-firm/" target="_blank" rel="noopener noreferrer"><img src="media27/cupra-enea-poster.webp" loading="lazy" alt="CUPRA"><b>CUPRA ↗</b><p>Samochód w scenerii Enea Stadionu.</p></a><a href="https://fotz.pl/film-i-fotografia-dla-firm/" target="_blank" rel="noopener noreferrer"><img src="media27/autospa-frame.webp" loading="lazy" alt="Auto Spa"><b>Auto Spa ↗</b><p>Przebieg usługi i efekt pracy nad autem.</p></a><a href="https://fotz.pl/film-i-fotografia-dla-firm/" target="_blank" rel="noopener noreferrer"><img src="media27/stadion-sanah.webp" loading="lazy" alt="Enea Stadion"><b>Enea Stadion ↗</b><p>Skala koncertu i emocje widowni.</p></a></div></section>
+<section class="brief" id="wycena"><div class="cols wrap"><div><div class="tag">Zakres projektu</div><h2>Co uwzględnić<br>w wycenie?</h2><p>W cenie od 4 990 zł netto przygotujemy siedem scenariuszy, zrealizujemy zdjęcia i zmontujemy serię w pionie. Na koszt wpływają m.in. liczba lokalizacji i liczba dni na planie.</p><p>Zaznacz dodatki, które Cię interesują.</p><label class="opt"><input type="checkbox" name="extra" value="Zdjęcia produktu">Zdjęcia produktu</label><label class="opt"><input type="checkbox" name="extra" value="Dodatkowy dzień zdjęciowy">Dodatkowy dzień zdjęciowy</label><label class="opt"><input type="checkbox" name="extra" value="Wersje poziome na stronę">Wersje poziome na stronę</label><div id="estimate" aria-live="polite"></div><p>Wolisz porozmawiać? <a href="tel:+48790814814">790 814 814</a></p></div>
+<form id="brief27" data-offer="VIDEO_4990" method="post" action="#wycena"><h2>Zapytaj o wycenę</h2>
+<div class="pair"><label>Imię<input name="name" autocomplete="given-name" required maxlength="80"></label><label>Firma<input name="company" required maxlength="120" autocomplete="organization"></label></div>
+<div class="pair"><label>E-mail<input name="email" type="email" required maxlength="180" autocomplete="email"></label><label>Telefon (opcjonalnie)<input name="phone" type="tel" maxlength="35" autocomplete="tel"></label></div>
+<div class="pair"><label>Budżet netto<select name="budget" required><option value="">Wybierz zakres</option><option>Poniżej 4 990 zł</option><option>4 990–8 000 zł</option><option>8 000–15 000 zł</option><option>Powyżej 15 000 zł</option><option>Do ustalenia</option></select></label>
+<label>Planowany start<select name="timing" required><option value="">Wybierz termin</option><option>Do 30 dni</option><option>1–3 miesiące</option><option>Później</option><option>Do ustalenia</option></select></label></div>
+<label>Co mamy pokazać i gdzie możemy nagrać materiał?<textarea name="goal" minlength="10" maxlength="840" rows="3" required placeholder="Wystarczą 2–3 zdania"></textarea></label>
+<input name="website" class="fax" autocomplete="off" tabindex="-1" aria-hidden="true">
+<p>Prosisz FOTZ Studio o kontakt w sprawie wyceny. <a target="_blank" rel="noopener noreferrer" href="https://fotz.pl/polityka-prywatnosci/">Polityka prywatności</a></p>
+<label class="check"><input type="checkbox" name="consent_ads">Zgadzam się na zapis identyfikatora kliknięcia w CRM FOTZ do pomiaru reklam (opcjonalnie).</label>
+<button type="submit" class="action" disabled>Poproś o wycenę ↗</button><div class="info" role="status" id="result"></div><noscript>Włącz JavaScript lub napisz na adam@fotz.pl.</noscript></form></div></section>
+<footer class="wrap"><b>FOTZ Studio sp. z o.o.</b><a href="mailto:adam@fotz.pl">adam@fotz.pl</a><a href="tel:+48790814814">+48 790 814 814</a></footer></main>
+<script>(()=>{
+'use strict';
+const form=document.querySelector('#brief27'),msg=document.querySelector('#result'),button=form.querySelector('button'),params=new URLSearchParams(location.search);
+const offer=form.dataset.offer;
+const tracked=()=>form.elements.consent_ads.checked;
+const src=(key,n=200)=>(params.get(key)||'').trim().slice(0,n);
+const campaign=src('utm_campaign');
+const matched=offer==='WWW_6000'?['fotz_2701_meta_www','fotz_2701_search_www'].includes(campaign):campaign==='fotz_2701_meta_video';
+const addOns=[...document.querySelectorAll('[name=extra]')];
+const selected=()=>addOns.filter(i=>i.checked).map(i=>i.value);
+const label=document.getElementById('estimate');
+function summary(){label.textContent=selected().length?'Do indywidualnej wyceny: '+selected().join(', ')+'.':'Wycena obejmie podstawowy zakres.'}
+addOns.forEach(i=>i.addEventListener('change',summary));summary();
+let pending=false,ok=false,prev={},storageKey='f27-'+offer;
+const live=['https://fotz.pl','https://www.fotz-studio.pl','https://fotz-studio.pl'].includes(location.origin);
+if(!live)button.textContent='Sprawdź formularz (podgląd)';
+button.disabled=false;
+form.addEventListener('submit',async e=>{
+ e.preventDefault(); if(ok||pending)return;
+ const data=Object.fromEntries(new FormData(form));
+ for(const k of Object.keys(data))data[k]=data[k].trim();
+ if(data.website||!data.company||!data.name||data.goal.length<10){msg.textContent='Podaj imię, nazwę firmy i co najmniej 10 znaków opisu.';return}
+ if(data.phone&&(!/^[+0-9 ().-]+$/.test(data.phone)||!/^\d{7,15}$/.test(data.phone.replace(/\D/g,'')))){msg.textContent='Sprawdź numer telefonu lub pozostaw pole puste.';return}
+ if(!live){msg.textContent='Pola wypełnione poprawnie. W podglądzie niczego nie wysyłamy.';return}
+ pending=button.disabled=true;msg.textContent='Wysyłamy zapytanie…';
+ try{
+ data.offer_id=offer;data.consent_ads=tracked();data.landing_page=location.origin+location.pathname;
+ if(selected().length)data.goal+='\nDodatkowo: '+selected().join(', ');
+ if(matched)for(const k of ['utm_source','utm_medium','utm_campaign','utm_content','utm_term']) data[k]=src(k);
+ if(data.consent_ads&&matched){const k=campaign.includes('search')?'gclid':'fbclid';if(src(k))data[k]=src(k,300)}
+ const digest=await crypto.subtle.digest('SHA-256',new TextEncoder().encode(JSON.stringify(data)));
+ const hash=Array.from(new Uint8Array(digest)).join('-');
+ try{prev=JSON.parse(sessionStorage.getItem(storageKey))||prev}catch{}
+ if(prev.hash!==hash||Date.now()-prev.at>86400000)prev={hash,at:Date.now(),id:crypto.randomUUID()};
+ try{sessionStorage.setItem(storageKey,JSON.stringify(prev))}catch{}
+ data.submission_id=prev.id;
+ const controller=new AbortController(),timer=setTimeout(()=>controller.abort(),25000);
+ let res,ack;
+ try{res=await fetch('https://uqkmdfpiwquooauvkgwb.supabase.co/functions/v1/fotz-brief-27',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(data),credentials:'omit',referrerPolicy:'no-referrer',redirect:'error',signal:controller.signal});ack=await res.json()}finally{clearTimeout(timer)}
+ if(!res.ok||ack.success!==true||ack.submission_id!==prev.id||typeof ack.duplicate!=='boolean')throw Error();
+ ok=true;msg.textContent='Dziękujemy! Mamy Twoje zapytanie. Wrócimy z propozycją zakresu i wyceną.';button.textContent='Zapytanie wysłane';
+ form.reset();
+ if(data.consent_ads&&!ack.duplicate&&matched){
+ try{(window.dataLayer=window.dataLayer||[]).push({event:'fotz_lead_confirmed',event_id:prev.id,offer_id:offer,campaign});}catch{}
+ }
+ }catch{msg.textContent='Nie mamy potwierdzenia zapisu. Spróbuj ponownie lub zadzwoń pod numer 790 814 814.'}
+ finally{pending=false;button.disabled=ok}
+});
+})();
+</script></body></html>
