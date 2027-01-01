@@ -301,6 +301,10 @@ const MarketingNieruchomosci = () => {
             <h2 className="text-3xl md:text-4xl font-heading font-bold mb-4">
               Powiązane <span className="text-gradient-premium">usługi</span>
             </h2>
+            <p className="mt-4 text-foreground/80">
+              Planujesz sprzedaż mieszkań? Zobacz, jak projektujemy{" "}
+              <a className="font-semibold underline underline-offset-4 hover:text-primary" href="https://fotz.pl/strony-internetowe/strony-internetowe-dla-deweloperow/">strony internetowe dla deweloperów</a>.
+            </p>
           </motion.div>
 
           <div className="grid md:grid-cols-2 lg:grid-cols-4 gap-6">
