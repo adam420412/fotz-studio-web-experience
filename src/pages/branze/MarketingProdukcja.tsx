@@ -84,7 +84,7 @@ const faqItems = [
 ];
 
 const relatedServices = [
-  { title: "Strony internetowe", href: "/uslugi/strony-internetowe", description: "Strony B2B dla producentów" },
+  { title: "Strony internetowe", href: "https://fotz.pl/strony-internetowe/strony-internetowe-dla-firm-produkcyjnych/", description: "Strony B2B dla producentów" },
   { title: "Spoty reklamowe", href: "/uslugi/produkcja-video", description: "Filmy korporacyjne" },
   { title: "Wizualizacje 3D", href: "/wizualizacje-3d", description: "Renderingi produktów" },
   { title: "Identyfikacja wizualna", href: "/uslugi/branding", description: "Branding przemysłowy" },
@@ -301,6 +301,10 @@ const MarketingProdukcja = () => {
             <h2 className="text-3xl md:text-4xl font-heading font-bold mb-4">
               Powiązane <span className="text-gradient-premium">usługi</span>
             </h2>
+            <p className="mt-4 text-foreground/80">
+              Produkujesz na wymiar? Zobacz, jak działa{" "}
+              <a className="font-semibold underline underline-offset-4 hover:text-primary" href="https://fotz.pl/strony-internetowe/konfigurator-produktu-3d/">konfigurator produktu 3D</a>.
+            </p>
           </motion.div>
 
           <div className="grid md:grid-cols-2 lg:grid-cols-4 gap-6">
