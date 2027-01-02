@@ -87,7 +87,7 @@ const relatedServices = [
   { title: "Fotograf Poznań", href: "/uslugi/fotografia", description: "Profesjonalna fotografia kulinarna" },
   { title: "Social Media", href: "/social-media/obsluga", description: "Obsługa social media restauracji" },
   { title: "Google Maps", href: "/seo/google-maps", description: "Widoczność lokalna" },
-  { title: "Strony internetowe", href: "/uslugi/strony-internetowe", description: "Strony z menu i rezerwacją" },
+  { title: "Strony internetowe", href: "https://fotz.pl/strony-internetowe/strony-internetowe-dla-restauracji/", description: "Strony z menu i rezerwacją" },
 ];
 
 const MarketingGastronomia = () => {

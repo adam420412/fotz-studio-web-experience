@@ -17,9 +17,30 @@ config=json.loads((ROOT/'vercel.json').read_text())
 published_targets={'https://fotz.pl/project/strona-internetowa-dla-ipersonel/'}
 published_targets.update(r['destination'] for r in config['redirects']
                          if r['destination'].startswith('https://fotz.pl/') and 'has' not in r and ':' not in r['source'])
-def approved_anchor(match):
+# Editorial links to published service pages. Require the exact anchor on
+# the corresponding route, without allowing cross-domain metadata or assets.
+service_links = {
+    '/dla-kogo/gastronomia': {
+        'https://fotz.pl/strony-internetowe/strony-internetowe-dla-restauracji/',
+    },
+    '/dla-kogo/turystyka': {
+        'https://fotz.pl/strony-internetowe/strony-internetowe-dla-hoteli/',
+    },
+    '/dla-kogo/produkcja': {
+        'https://fotz.pl/strony-internetowe/strony-internetowe-dla-firm-produkcyjnych/',
+        'https://fotz.pl/strony-internetowe/konfigurator-produktu-3d/',
+    },
+    '/dla-kogo/nieruchomosci': {
+        'https://fotz.pl/strony-internetowe/strony-internetowe-dla-deweloperow/',
+    },
+    '/blog/marketing-firma-budowlana': {
+        'https://fotz.pl/strony-internetowe/strona-internetowa-dla-firmy-budowlanej/',
+    },
+}
+
+def approved_anchor(match, expected):
     url=match.group(3)
-    if re.split(r'[?#]', url, maxsplit=1)[0] in published_targets:
+    if url in expected or re.split(r'[?#]', url, maxsplit=1)[0] in published_targets:
         return match.group(1)+match.group(2)
     return match.group(0)
 
@@ -39,7 +60,7 @@ class Head(HTMLParser):
     def handle_endtag(self,tag):
         if tag=='title' and self.current is not None: self.titles.append(self.current); self.current=None
 
-def inspect(html, check_local_assets=True):
+def inspect(html, check_local_assets=True, route=None):
     h=Head();h.feed(html);issues=[]
     if '\x00' in html:issues.append('NUL byte in generated HTML')
     if '\ufffd' in html:issues.append('replacement character in generated HTML')
@@ -74,9 +95,11 @@ def inspect(html, check_local_assets=True):
         except (ValueError,KeyError,TypeError): issues.append('invalid CMS bootstrap JSON')
     # Website URLs in rendered markup and schema must not use the old domain.
     rendered_html=re.sub(bootstrap_pattern, '', html)
-    # Only public anchor destinations moved per vercel.json may use fotz.pl.
+    expected = service_links.get(route, set())
+    for missing in sorted(expected.difference(h.links)):
+        issues.append(f'missing service link: {missing}')
     # Keep checking canonical, schema, asset and unrecognized links.
-    rendered_html=re.sub(r'''(<a\b[^>]*?\shref\s*=\s*(["']))([^"']*)\2''', approved_anchor, rendered_html, flags=re.I)
+    rendered_html=re.sub(r'''(<a\b[^>]*?\shref\s*=\s*(["']))([^"']*)\2''', lambda m: approved_anchor(m, expected), rendered_html, flags=re.I)
     if re.search(r'https?://(?:www\.)?fotz\.pl(?=[/\s\"\'<>?#]|$)', rendered_html):issues.append('old website URL in generated HTML')
     if not noindex:
         body = re.search(r'<!-- fotz-body:start -->([\s\S]*?)<!-- fotz-body:end -->', html)
@@ -107,7 +130,7 @@ def inspect(html, check_local_assets=True):
 pages=[]
 for file in sorted(DIST.rglob('index.html')):
     relative=file.parent.relative_to(DIST).as_posix(); route='/' if relative=='.' else '/'+relative
-    pages.append({'path':route,**inspect(file.read_text())})
+    pages.append({'path':route,**inspect(file.read_text(), route=route)})
 sitemaps=[]
 for file in sorted((ROOT/'public').glob('sitemap-*.xml')):
     document=ET.parse(file)  # Reject malformed XML before reporting success.
@@ -162,7 +185,7 @@ if '--live' in sys.argv:
         u='https://www.fotz-studio.pl'+quote(page['path'], safe='/')
         try:
             with urllib.request.urlopen(urllib.request.Request(u,headers={'User-Agent':'FOTZ-Site-Audit/1.0'}),timeout=20) as r:
-                result=inspect(r.read().decode('utf8','replace'),check_local_assets=False)
+                result=inspect(r.read().decode('utf8','replace'),check_local_assets=False, route=page['path'])
                 result.pop('links')
                 if result['canonical']!=page['canonical']: result['issues'].append('live canonical differs from reviewed build')
                 if result['noindex']!=page['noindex']: result['issues'].append('live indexing directive differs from reviewed build')
